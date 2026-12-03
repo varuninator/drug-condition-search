@@ -1,0 +1,905 @@
+{
+  "records": [
+    {
+      "query": "lisinopril",
+      "spl_version": 5,
+      "published_date": "Nov 27, 2026",
+      "title": "LISINOPRIL TABLET [QPHARMA, INC.]",
+      "setid": "e56f3738-3103-3ba4-e053-2a95a90aebb4",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/e56f3738-3103-3ba4-e053-2a95a90aebb4.xml",
+      "downloaded_at": "2026-12-02T23:26:35.405225+00:00"
+    },
+    {
+      "query": "amlodipine",
+      "spl_version": 3,
+      "published_date": "Nov 23, 2026",
+      "title": "AMLODIPINE BESYLATE TABLET [REMEDYREPACK INC.]",
+      "setid": "3e0fbf93-cc64-4fa5-b586-c2020614c884",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3e0fbf93-cc64-4fa5-b586-c2020614c884.xml",
+      "downloaded_at": "2026-12-02T23:26:36.715335+00:00"
+    },
+    {
+      "query": "metformin",
+      "spl_version": 17,
+      "published_date": "Nov 27, 2026",
+      "title": "METFORMIN HYDROCHLORIDE (METFORMIN HYDROCHLORIDE) TABLET, FILM COATED METFORMIN HYDROCHLORIDE TABLET, FILM COATED [MARKSANS PHARMA LIMITED]",
+      "setid": "b8004451-7b26-425b-b5ea-cbb1b08e30e3",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/b8004451-7b26-425b-b5ea-cbb1b08e30e3.xml",
+      "downloaded_at": "2026-12-02T23:26:38.103295+00:00"
+    },
+    {
+      "query": "atorvastatin",
+      "spl_version": 16,
+      "published_date": "Nov 30, 2026",
+      "title": "ATORVASTATIN CALCIUM TABLET, FILM COATED [REMEDYREPACK INC.]",
+      "setid": "9786388d-ac8d-4646-9fe4-b33e8fda86b2",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9786388d-ac8d-4646-9fe4-b33e8fda86b2.xml",
+      "downloaded_at": "2026-12-02T23:26:39.472166+00:00"
+    },
+    {
+      "query": "omeprazole",
+      "spl_version": 6,
+      "published_date": "Nov 30, 2026",
+      "title": "OMEPRAZOLE CAPSULE, DELAYED RELEASE [AMERICAN HEALTH PACKAGING]",
+      "setid": "205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/205652e1-7fbc-4b6a-bbd6-2fd346d812df.xml",
+      "downloaded_at": "2026-12-02T23:26:40.847028+00:00"
+    },
+    {
+      "query": "sumatriptan",
+      "spl_version": 18,
+      "published_date": "Nov 30, 2026",
+      "title": "SUMATRIPTAN SUCCINATE INJECTION [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+      "setid": "f235152e-dd8d-4679-9d9f-404fe5ff4fba",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/f235152e-dd8d-4679-9d9f-404fe5ff4fba.xml",
+      "downloaded_at": "2026-12-02T23:26:42.169599+00:00"
+    },
+    {
+      "query": "topiramate",
+      "spl_version": 34,
+      "published_date": "Nov 30, 2026",
+      "title": "TOPIRAMATE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+      "setid": "32b48ea0-a215-43b8-83b4-a5435a686d68",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/32b48ea0-a215-43b8-83b4-a5435a686d68.xml",
+      "downloaded_at": "2026-12-02T23:26:43.567877+00:00"
+    },
+    {
+      "query": "fluoxetine",
+      "spl_version": 1,
+      "published_date": "Nov 27, 2026",
+      "title": "FLUOXETINE SOLUTION [SOLIS PHARMACEUTICALS INC.]",
+      "setid": "60264e51-23c9-24a4-e063-6394a90aa302",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/60264e51-23c9-24a4-e063-6394a90aa302.xml",
+      "downloaded_at": "2026-12-02T23:26:44.971071+00:00"
+    },
+    {
+      "query": "sertraline",
+      "spl_version": 6,
+      "published_date": "Nov 23, 2026",
+      "title": "SERTRALINE HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+      "setid": "cac718b8-64bc-4aca-9b22-f2b00077bd41",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/cac718b8-64bc-4aca-9b22-f2b00077bd41.xml",
+      "downloaded_at": "2026-12-02T23:26:46.306161+00:00"
+    },
+    {
+      "query": "montelukast",
+      "spl_version": 6,
+      "published_date": "Nov 23, 2026",
+      "title": "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+      "setid": "a4dc63cf-8145-42f4-9437-93b414d2aed4",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/a4dc63cf-8145-42f4-9437-93b414d2aed4.xml",
+      "downloaded_at": "2026-12-02T23:26:47.657637+00:00"
+    },
+    {
+      "query": "losartan",
+      "spl_version": 12,
+      "published_date": "Nov 26, 2026",
+      "title": "LOSARTAN POTASSIUM TABLET, FILM COATED [REMEDYREPACK INC.]",
+      "setid": "df4f55f0-fb11-4f6f-a7ed-127b50f955fc",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/df4f55f0-fb11-4f6f-a7ed-127b50f955fc.xml",
+      "downloaded_at": "2026-12-02T23:48:02.954635+00:00"
+    },
+    {
+      "query": "valsartan",
+      "spl_version": 4,
+      "published_date": "Nov 18, 2026",
+      "title": "VALSARTAN TABLET, FILM COATED [AMERICAN HEALTH PACKAGING]",
+      "setid": "7ea2fdf1-4fda-47a7-8110-62fb6468c989",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7ea2fdf1-4fda-47a7-8110-62fb6468c989.xml",
+      "downloaded_at": "2026-12-02T23:48:05.930637+00:00"
+    },
+    {
+      "query": "irbesartan",
+      "spl_version": 4,
+      "published_date": "Nov 11, 2026",
+      "title": "IRBESARTAN TABLET [BRYANT RANCH PREPACK]",
+      "setid": "bc07bbf5-b1c6-4854-b6af-e06520c20728",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/bc07bbf5-b1c6-4854-b6af-e06520c20728.xml",
+      "downloaded_at": "2026-12-02T23:48:07.218638+00:00"
+    },
+    {
+      "query": "candesartan",
+      "spl_version": 4,
+      "published_date": "Sep 09, 2026",
+      "title": "CANDESARTAN CILEXETIL TABLET [VIONA PHARMACEUTICALS INC]",
+      "setid": "9da86c48-5911-4512-8c71-eca4a6418cf6",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9da86c48-5911-4512-8c71-eca4a6418cf6.xml",
+      "downloaded_at": "2026-12-02T23:48:08.514248+00:00"
+    },
+    {
+      "query": "olmesartan",
+      "spl_version": 4,
+      "published_date": "Nov 25, 2026",
+      "title": "OLMESARTAN MEDOXOMIL TABLET, COATED OLMESARTAN MEDOXOMIL TABLET, COATED [INVENTIA HEALTHCARE LIMITED]",
+      "setid": "05a807bf-5175-43a2-a676-215bba2645a8",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/05a807bf-5175-43a2-a676-215bba2645a8.xml",
+      "downloaded_at": "2026-12-02T23:48:09.811059+00:00"
+    },
+    {
+      "query": "enalapril",
+      "spl_version": 5,
+      "published_date": "Nov 18, 2026",
+      "title": "ENALAPRIL MALEATE ORAL SOLUTION (ENALAPRIL MALEATE) SOLUTION [BIONPHARMA INC.]",
+      "setid": "9391b8d8-2217-4838-8976-1a5ad90ef4ca",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9391b8d8-2217-4838-8976-1a5ad90ef4ca.xml",
+      "downloaded_at": "2026-12-02T23:48:11.048060+00:00"
+    },
+    {
+      "query": "ramipril",
+      "spl_version": 5,
+      "published_date": "Nov 25, 2026",
+      "title": "RAMIPRIL CAPSULE [BLUEPOINT LABORATORIES]",
+      "setid": "45707435-4fc8-457e-9ff2-02d7be9b4a6e",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/45707435-4fc8-457e-9ff2-02d7be9b4a6e.xml",
+      "downloaded_at": "2026-12-02T23:48:12.379625+00:00"
+    },
+    {
+      "query": "benazepril",
+      "spl_version": 19,
+      "published_date": "Nov 16, 2026",
+      "title": "BENAZEPRIL HYDROCHLORIDE TABLET, COATED [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "1a7b373a-9b74-4b9d-93fb-081614222e30",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/1a7b373a-9b74-4b9d-93fb-081614222e30.xml",
+      "downloaded_at": "2026-12-02T23:48:13.687621+00:00"
+    },
+    {
+      "query": "metoprolol",
+      "spl_version": 23,
+      "published_date": "Nov 30, 2026",
+      "title": "METOPROLOL (METOPROLOL TARTRATE) INJECTION [BAXTER HEALTHCARE CORPORATION]",
+      "setid": "09566368-f91d-43a3-b683-30c844fb125a",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/09566368-f91d-43a3-b683-30c844fb125a.xml",
+      "downloaded_at": "2026-12-02T23:48:14.965753+00:00"
+    },
+    {
+      "query": "atenolol",
+      "spl_version": 4,
+      "published_date": "Nov 27, 2026",
+      "title": "ATENOLOL TABLET [QPHARMA INC]",
+      "setid": "f682a775-2255-05e2-e053-2a95a90ac3f3",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/f682a775-2255-05e2-e053-2a95a90ac3f3.xml",
+      "downloaded_at": "2026-12-02T23:48:16.273942+00:00"
+    },
+    {
+      "query": "carvedilol",
+      "spl_version": 8,
+      "published_date": "Nov 23, 2026",
+      "title": "CARVEDILOL TABLET, FILM COATED [REMEDYREPACK INC.]",
+      "setid": "08aa41bb-38a1-4679-8236-04942538d4d6",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/08aa41bb-38a1-4679-8236-04942538d4d6.xml",
+      "downloaded_at": "2026-12-02T23:48:17.599572+00:00"
+    },
+    {
+      "query": "bisoprolol",
+      "spl_version": 2,
+      "published_date": "Nov 13, 2026",
+      "title": "BISOPROLOL FUMARATE TABLET [ANI PHARMACEUTICALS, INC.]",
+      "setid": "6517d564-ea55-4084-a8ab-34fea548c24e",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6517d564-ea55-4084-a8ab-34fea548c24e.xml",
+      "downloaded_at": "2026-12-02T23:48:20.037200+00:00"
+    },
+    {
+      "query": "propranolol",
+      "spl_version": 4,
+      "published_date": "Nov 27, 2026",
+      "title": "PROPRANOLOL HYDROCHLORIDE TABLET [REMEDYREPACK INC.]",
+      "setid": "554c7446-8407-460e-b157-f860c5afbf12",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/554c7446-8407-460e-b157-f860c5afbf12.xml",
+      "downloaded_at": "2026-12-02T23:48:21.307401+00:00"
+    },
+    {
+      "query": "diltiazem",
+      "spl_version": 11,
+      "published_date": "Nov 30, 2026",
+      "title": "DILTIAZEM HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [UPSHER-SMITH LABORATORIES, LLC]",
+      "setid": "f276d9fe-a685-4d99-ad82-d4452ef4ba98",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/f276d9fe-a685-4d99-ad82-d4452ef4ba98.xml",
+      "downloaded_at": "2026-12-02T23:48:22.644272+00:00"
+    },
+    {
+      "query": "verapamil",
+      "spl_version": 9,
+      "published_date": "Nov 30, 2026",
+      "title": "VERAPAMIL HYDROCHLORIDE INJECTION, SOLUTION VERAPAMIL HYDROCHLORIDE INJECTION, SOLUTION [BAXTER HEALTHCARE CORPORATION]",
+      "setid": "03c5daf8-5399-4d89-a747-9a9d7667b6e4",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/03c5daf8-5399-4d89-a747-9a9d7667b6e4.xml",
+      "downloaded_at": "2026-12-02T23:48:23.915084+00:00"
+    },
+    {
+      "query": "nifedipine",
+      "spl_version": 32,
+      "published_date": "Nov 19, 2026",
+      "title": "NIFEDIPINE TABLET, FILM COATED, EXTENDED RELEASE [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "86c1bdae-c749-4ec3-90f6-7ebe8e76c461",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/86c1bdae-c749-4ec3-90f6-7ebe8e76c461.xml",
+      "downloaded_at": "2026-12-02T23:48:25.182701+00:00"
+    },
+    {
+      "query": "hydrochlorothiazide",
+      "spl_version": 5,
+      "published_date": "Nov 27, 2026",
+      "title": "HYDROCHLOROTHIAZIDE TABLET [QPHARMA INC]",
+      "setid": "f795db5e-d5ef-4a20-e053-6394a90a7fda",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/f795db5e-d5ef-4a20-e053-6394a90a7fda.xml",
+      "downloaded_at": "2026-12-02T23:48:26.474579+00:00"
+    },
+    {
+      "query": "chlorthalidone",
+      "spl_version": 15,
+      "published_date": "Nov 02, 2026",
+      "title": "CHLORTHALIDONE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "08b7ee65-53a5-ffbb-e063-6294a90ad4ee",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/08b7ee65-53a5-ffbb-e063-6294a90ad4ee.xml",
+      "downloaded_at": "2026-12-02T23:48:27.725874+00:00"
+    },
+    {
+      "query": "furosemide",
+      "spl_version": 24,
+      "published_date": "Nov 30, 2026",
+      "title": "FUROSEMIDE INJECTION, SOLUTION [BAXTER HEALTHCARE CORPORATION]",
+      "setid": "c71371a7-75c5-45b8-b762-8d782d4c71bc",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c71371a7-75c5-45b8-b762-8d782d4c71bc.xml",
+      "downloaded_at": "2026-12-02T23:48:29.004894+00:00"
+    },
+    {
+      "query": "spironolactone",
+      "spl_version": 12,
+      "published_date": "Nov 23, 2026",
+      "title": "SPIRONOLACTONE TABLET, COATED [REMEDYREPACK INC.]",
+      "setid": "8f0291a9-c8a6-4298-a540-23abc01fae09",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/8f0291a9-c8a6-4298-a540-23abc01fae09.xml",
+      "downloaded_at": "2026-12-02T23:48:30.301420+00:00"
+    },
+    {
+      "query": "torsemide",
+      "spl_version": 2,
+      "published_date": "Nov 27, 2026",
+      "title": "TORSEMIDE TABLET [KESIN PHARMA CORPORATION]",
+      "setid": "5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5eeca7b4-92ac-bb1f-e063-6394a90a036a.xml",
+      "downloaded_at": "2026-12-02T23:48:31.563078+00:00"
+    },
+    {
+      "query": "rosuvastatin",
+      "spl_version": 10,
+      "published_date": "Nov 23, 2026",
+      "title": "ROSUVASTATIN CALCIUM TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+      "setid": "3dd06868-6b71-4ddd-bc9c-57e1cf6656a5",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3dd06868-6b71-4ddd-bc9c-57e1cf6656a5.xml",
+      "downloaded_at": "2026-12-02T23:48:32.913670+00:00"
+    },
+    {
+      "query": "pravastatin",
+      "spl_version": 101,
+      "published_date": "Nov 26, 2026",
+      "title": "PRAVASTATIN SODIUM TABLET [BRYANT RANCH PREPACK]",
+      "setid": "03e27551-b3bf-47dd-b3ec-cd9a66ace3c4",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/03e27551-b3bf-47dd-b3ec-cd9a66ace3c4.xml",
+      "downloaded_at": "2026-12-02T23:48:34.220875+00:00"
+    },
+    {
+      "query": "simvastatin",
+      "spl_version": 5,
+      "published_date": "Nov 27, 2026",
+      "title": "SIMVASTATIN TABLET, FILM COATED [QPHARMA, INC.]",
+      "setid": "f71f71db-e0dd-6609-e053-6294a90a4450",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/f71f71db-e0dd-6609-e053-6294a90a4450.xml",
+      "downloaded_at": "2026-12-02T23:48:35.558858+00:00"
+    },
+    {
+      "query": "lovastatin",
+      "spl_version": 19,
+      "published_date": "Nov 17, 2026",
+      "title": "LOVASTATIN TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "ac86821f-d741-4ab1-bd03-ce8797dd4f34",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ac86821f-d741-4ab1-bd03-ce8797dd4f34.xml",
+      "downloaded_at": "2026-12-02T23:48:36.866479+00:00"
+    },
+    {
+      "query": "ezetimibe",
+      "spl_version": 7,
+      "published_date": "Nov 23, 2026",
+      "title": "EZETIMIBE TABLET [NORTHSTAR RX LLC]",
+      "setid": "5f5644a9-e019-4e5d-ab6f-3d30b1024c5a",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5f5644a9-e019-4e5d-ab6f-3d30b1024c5a.xml",
+      "downloaded_at": "2026-12-02T23:48:38.168770+00:00"
+    },
+    {
+      "query": "fenofibrate",
+      "spl_version": 3,
+      "published_date": "Nov 19, 2026",
+      "title": "FENOFIBRATE TABLET [MAJOR PHARMACEUTICALS]",
+      "setid": "3f4e5db8-5bfb-4b24-8465-9757cbaad2be",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3f4e5db8-5bfb-4b24-8465-9757cbaad2be.xml",
+      "downloaded_at": "2026-12-02T23:48:39.471995+00:00"
+    },
+    {
+      "query": "gemfibrozil",
+      "spl_version": 1,
+      "published_date": "Nov 23, 2026",
+      "title": "GEMFIBROZIL TABLET [PREFERRED PHARMACEUTICALS INC.]",
+      "setid": "fb6c1b70-9f1c-4195-8d64-88fab56c8c63",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/fb6c1b70-9f1c-4195-8d64-88fab56c8c63.xml",
+      "downloaded_at": "2026-12-02T23:48:40.729255+00:00"
+    },
+    {
+      "query": "glipizide",
+      "spl_version": 6,
+      "published_date": "Nov 26, 2026",
+      "title": "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]",
+      "setid": "0df8f606-97b3-463c-a132-338cf4630a71",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/0df8f606-97b3-463c-a132-338cf4630a71.xml",
+      "downloaded_at": "2026-12-02T23:48:42.001509+00:00"
+    },
+    {
+      "query": "glimepiride",
+      "spl_version": 17,
+      "published_date": "Nov 17, 2026",
+      "title": "GLIMEPIRIDE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "2794f86b-d521-414b-8154-5dd1e2519653",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/2794f86b-d521-414b-8154-5dd1e2519653.xml",
+      "downloaded_at": "2026-12-02T23:48:43.308794+00:00"
+    },
+    {
+      "query": "glyburide",
+      "spl_version": 4,
+      "published_date": "Nov 11, 2026",
+      "title": "GLYBURIDE TABLET [CHARTWELL RX, LLC]",
+      "setid": "7e661288-2d24-4403-86a1-754afa1d04ff",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7e661288-2d24-4403-86a1-754afa1d04ff.xml",
+      "downloaded_at": "2026-12-02T23:48:44.583486+00:00"
+    },
+    {
+      "query": "pioglitazone",
+      "spl_version": 2,
+      "published_date": "Sep 17, 2026",
+      "title": "PIOGLITAZONE HYDROCHLORIDE TABLET [REMEDYREPACK INC.]",
+      "setid": "04577c39-a9c0-4c66-a775-4c79e2c3dea5",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/04577c39-a9c0-4c66-a775-4c79e2c3dea5.xml",
+      "downloaded_at": "2026-12-02T23:48:47.131488+00:00"
+    },
+    {
+      "query": "sitagliptin",
+      "spl_version": 4,
+      "published_date": "Nov 30, 2026",
+      "title": "SITAGLIPTIN TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+      "setid": "5f6da02c-aec6-2129-e063-6294a90abb11",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5f6da02c-aec6-2129-e063-6294a90abb11.xml",
+      "downloaded_at": "2026-12-02T23:48:48.507534+00:00"
+    },
+    {
+      "query": "linagliptin",
+      "spl_version": 6,
+      "published_date": "Jan 16, 2026",
+      "title": "LINAGLIPTIN TABLET, FILM COATED [SUNSHINE LAKE PHARMA CO., LTD.]",
+      "setid": "cbdbd4b2-c07b-00e1-e053-2995a90a5fc9",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/cbdbd4b2-c07b-00e1-e053-2995a90a5fc9.xml",
+      "downloaded_at": "2026-12-02T23:48:49.843914+00:00"
+    },
+    {
+      "query": "empagliflozin",
+      "spl_version": 12,
+      "published_date": "Nov 26, 2026",
+      "title": "JARDIANCE (EMPAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+      "setid": "942a82a4-cbbd-4e44-9965-8d03f767912b",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/942a82a4-cbbd-4e44-9965-8d03f767912b.xml",
+      "downloaded_at": "2026-12-02T23:48:51.208387+00:00"
+    },
+    {
+      "query": "dapagliflozin",
+      "spl_version": 3,
+      "published_date": "Nov 27, 2026",
+      "title": "DAPAGLIFLOZIN TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+      "setid": "c4264ff6-5199-49e9-91d3-3ad67b42f88d",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c4264ff6-5199-49e9-91d3-3ad67b42f88d.xml",
+      "downloaded_at": "2026-12-02T23:48:52.549417+00:00"
+    },
+    {
+      "query": "canagliflozin",
+      "spl_version": 9,
+      "published_date": "Sep 23, 2026",
+      "title": "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+      "setid": "4e946ba3-02c4-4a10-9d5e-f2d87b534dc3",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/4e946ba3-02c4-4a10-9d5e-f2d87b534dc3.xml",
+      "downloaded_at": "2026-12-02T23:48:53.888416+00:00"
+    },
+    {
+      "query": "acarbose",
+      "spl_version": 4,
+      "published_date": "Nov 13, 2026",
+      "title": "ACARBOSE TABLET [CHARTWELL RX, LLC]",
+      "setid": "d1b627e1-d78d-47dd-93f5-2bf4998466ba",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/d1b627e1-d78d-47dd-93f5-2bf4998466ba.xml",
+      "downloaded_at": "2026-12-02T23:48:55.215004+00:00"
+    },
+    {
+      "query": "repaglinide",
+      "spl_version": 100,
+      "published_date": "Nov 17, 2025",
+      "title": "REPAGLINIDE TABLET [BRYANT RANCH PREPACK]",
+      "setid": "6ae28683-28cc-408e-90f9-6a3dddfc668d",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6ae28683-28cc-408e-90f9-6a3dddfc668d.xml",
+      "downloaded_at": "2026-12-02T23:48:56.498818+00:00"
+    },
+    {
+      "query": "pantoprazole",
+      "spl_version": 4,
+      "published_date": "Nov 26, 2026",
+      "title": "PANTOPRAZOLE SODIUM TABLET, DELAYED RELEASE [QPHARMA INC]",
+      "setid": "fbd035d0-529c-6033-e053-6294a90abf07",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/fbd035d0-529c-6033-e053-6294a90abf07.xml",
+      "downloaded_at": "2026-12-02T23:48:57.849122+00:00"
+    },
+    {
+      "query": "lansoprazole",
+      "spl_version": 7,
+      "published_date": "Nov 30, 2026",
+      "title": "LANSOPRAZOLE CAPSULE, DELAYED RELEASE [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+      "setid": "a9dd7e56-1aee-5f0b-e053-2995a90a43bf",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/a9dd7e56-1aee-5f0b-e053-2995a90a43bf.xml",
+      "downloaded_at": "2026-12-02T23:48:59.171327+00:00"
+    },
+    {
+      "query": "esomeprazole",
+      "spl_version": 2,
+      "published_date": "Nov 30, 2026",
+      "title": "ESOMEPRAZOLE MAGNESIUM CAPSULE, DELAYED RELEASE [ADVANCED RX OF TENNESSEE, LLC]",
+      "setid": "1e92676a-6c59-796d-e063-6294a90aaab4",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/1e92676a-6c59-796d-e063-6294a90aaab4.xml",
+      "downloaded_at": "2026-12-02T23:49:00.523680+00:00"
+    },
+    {
+      "query": "rabeprazole",
+      "spl_version": 10,
+      "published_date": "Nov 23, 2026",
+      "title": "RABEPRAZOLE SODIUM TABLET, DELAYED RELEASE [BRYANT RANCH PREPACK]",
+      "setid": "9ea2552c-873c-4ab2-84b0-dd54e84e4eee",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9ea2552c-873c-4ab2-84b0-dd54e84e4eee.xml",
+      "downloaded_at": "2026-12-02T23:49:01.882760+00:00"
+    },
+    {
+      "query": "famotidine",
+      "spl_version": 2,
+      "published_date": "Nov 26, 2026",
+      "title": "FAMOTIDINE TABLET [APACE PACKAGING, LLC]",
+      "setid": "6632e0c2-5b32-0e4f-e053-2991aa0a34d3",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6632e0c2-5b32-0e4f-e053-2991aa0a34d3.xml",
+      "downloaded_at": "2026-12-02T23:49:03.194650+00:00"
+    },
+    {
+      "query": "sucralfate",
+      "spl_version": 4,
+      "published_date": "Nov 26, 2026",
+      "title": "SUCRALFATE SUSPENSION [ANI PHARMACEUTICALS, INC.]",
+      "setid": "7d1907c9-d292-4cf9-bb63-ebad771bddab",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7d1907c9-d292-4cf9-bb63-ebad771bddab.xml",
+      "downloaded_at": "2026-12-02T23:49:04.420184+00:00"
+    },
+    {
+      "query": "mesalamine",
+      "spl_version": 2,
+      "published_date": "Nov 26, 2026",
+      "title": "MESALAMINE SUSPENSION [RISING PHARMA HOLDINGS, INC.]",
+      "setid": "7d650a0d-481a-4df0-a6c8-6e12736482be",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7d650a0d-481a-4df0-a6c8-6e12736482be.xml",
+      "downloaded_at": "2026-12-02T23:49:05.671426+00:00"
+    },
+    {
+      "query": "sulfasalazine",
+      "spl_version": 2,
+      "published_date": "Nov 16, 2026",
+      "title": "SULFASALAZINE TABLET [RISING PHARMA HOLDINGS, INC.]",
+      "setid": "3254432e-87a4-4af0-afd1-d9e6f1b0efd4",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3254432e-87a4-4af0-afd1-d9e6f1b0efd4.xml",
+      "downloaded_at": "2026-12-02T23:49:06.916699+00:00"
+    },
+    {
+      "query": "rizatriptan",
+      "spl_version": 14,
+      "published_date": "Oct 12, 2026",
+      "title": "RIZATRIPTAN BENZOATE TABLET, ORALLY DISINTEGRATING [GLENMARK PHARMACEUTICALS INC., USA]",
+      "setid": "4de33a24-db69-444a-b04d-c69ccba57ab2",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/4de33a24-db69-444a-b04d-c69ccba57ab2.xml",
+      "downloaded_at": "2026-12-02T23:49:08.269018+00:00"
+    },
+    {
+      "query": "zolmitriptan",
+      "spl_version": 7,
+      "published_date": "Apr 17, 2026",
+      "title": "ZOLMITRIPTAN TABLET, FILM COATED [BLUEPOINT LABORATORIES]",
+      "setid": "e6628b7a-0b63-4e6f-a5e7-2fa195265235",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/e6628b7a-0b63-4e6f-a5e7-2fa195265235.xml",
+      "downloaded_at": "2026-12-02T23:49:09.565014+00:00"
+    },
+    {
+      "query": "naratriptan",
+      "spl_version": 1,
+      "published_date": "Aug 12, 2026",
+      "title": "NARATRIPTAN TABLET [ASCLEMED USA INC.]",
+      "setid": "63ea356f-0895-4540-b242-8e611eacd938",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/63ea356f-0895-4540-b242-8e611eacd938.xml",
+      "downloaded_at": "2026-12-02T23:49:10.855017+00:00"
+    },
+    {
+      "query": "eletriptan",
+      "spl_version": 2,
+      "published_date": "May 21, 2026",
+      "title": "ELETRIPTAN HYDROBROMIDE TABLET, FILM COATED [APNAR PHARMA LP]",
+      "setid": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/49686c51-bbd9-45f0-92b1-8ffa81612e35.xml",
+      "downloaded_at": "2026-12-02T23:49:12.163015+00:00"
+    },
+    {
+      "query": "frovatriptan",
+      "spl_version": 7,
+      "published_date": "Nov 19, 2026",
+      "title": "FROVATRIPTAN (FROVATRIPTAN SUCCINATE) TABLET, FILM COATED [INGENUS PHARMACEUTICALS, LLC]",
+      "setid": "92c91060-c06e-4a8a-b586-a3fb25c33433",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/92c91060-c06e-4a8a-b586-a3fb25c33433.xml",
+      "downloaded_at": "2026-12-02T23:49:13.474313+00:00"
+    },
+    {
+      "query": "almotriptan",
+      "spl_version": 10,
+      "published_date": "Jan 08, 2026",
+      "title": "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+      "setid": "6fa380c4-c885-4743-85bf-88819ae68645",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6fa380c4-c885-4743-85bf-88819ae68645.xml",
+      "downloaded_at": "2026-12-02T23:49:14.778314+00:00"
+    },
+    {
+      "query": "levetiracetam",
+      "spl_version": 7,
+      "published_date": "Nov 30, 2026",
+      "title": "LEVETIRACETAM INJECTION [BAXTER HEALTHCARE CORPORATION]",
+      "setid": "3d88adda-9580-44bf-b75c-d615c973c1e1",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3d88adda-9580-44bf-b75c-d615c973c1e1.xml",
+      "downloaded_at": "2026-12-02T23:49:16.140246+00:00"
+    },
+    {
+      "query": "lamotrigine",
+      "spl_version": 29,
+      "published_date": "Nov 30, 2026",
+      "title": "LAMOTRIGINE TABLET, CHEWABLE [AUROBINDO PHARMA LIMITED]",
+      "setid": "e08920c2-04a3-4fb5-acc5-0af3140f82e9",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/e08920c2-04a3-4fb5-acc5-0af3140f82e9.xml",
+      "downloaded_at": "2026-12-02T23:49:17.494244+00:00"
+    },
+    {
+      "query": "carbamazepine",
+      "spl_version": 2,
+      "published_date": "Nov 30, 2026",
+      "title": "CARBAMAZEPINE SUSPENSION [PRECISION DOSE, INC.]",
+      "setid": "84f4484d-b1ef-45b3-9b37-b4d8df7d6ccd",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/84f4484d-b1ef-45b3-9b37-b4d8df7d6ccd.xml",
+      "downloaded_at": "2026-12-02T23:49:18.861244+00:00"
+    },
+    {
+      "query": "oxcarbazepine",
+      "spl_version": 29,
+      "published_date": "Nov 25, 2026",
+      "title": "OXCARBAZEPINE SUSPENSION [AMNEAL PHARMACEUTICALS LLC]",
+      "setid": "2515391e-3a88-4226-92e5-f641c8409fe5",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/2515391e-3a88-4226-92e5-f641c8409fe5.xml",
+      "downloaded_at": "2026-12-02T23:49:20.226800+00:00"
+    },
+    {
+      "query": "lacosamide",
+      "spl_version": 5,
+      "published_date": "Nov 30, 2026",
+      "title": "LACOSAMIDE SOLUTION [AUROBINDO PHARMA LIMITED]",
+      "setid": "614490ce-a62c-4222-8e4b-ce802cf63028",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/614490ce-a62c-4222-8e4b-ce802cf63028.xml",
+      "downloaded_at": "2026-12-02T23:49:21.537878+00:00"
+    },
+    {
+      "query": "gabapentin",
+      "spl_version": 6,
+      "published_date": "Nov 30, 2026",
+      "title": "GABAPENTIN CAPSULE [ADVANCED RX PHARMACY OF TENNESSEE, LLC]",
+      "setid": "ec1c621b-db2a-1567-e053-2995a90a8695",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ec1c621b-db2a-1567-e053-2995a90a8695.xml",
+      "downloaded_at": "2026-12-02T23:49:22.868883+00:00"
+    },
+    {
+      "query": "pregabalin",
+      "spl_version": 5,
+      "published_date": "Nov 30, 2026",
+      "title": "PREGABALIN CAPSULE [AUROBINDO PHARMA LIMITED]",
+      "setid": "11034861-eef2-4996-8082-afc3c1769171",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/11034861-eef2-4996-8082-afc3c1769171.xml",
+      "downloaded_at": "2026-12-02T23:49:24.279880+00:00"
+    },
+    {
+      "query": "zonisamide",
+      "spl_version": 8,
+      "published_date": "Nov 13, 2026",
+      "title": "ZONISAMIDE CAPSULE [PREFERRED PHARMACEUTICALS, INC.]",
+      "setid": "53ecba6c-0de4-4e11-81d5-6deac79accd5",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/53ecba6c-0de4-4e11-81d5-6deac79accd5.xml",
+      "downloaded_at": "2026-12-02T23:49:25.609881+00:00"
+    },
+    {
+      "query": "escitalopram",
+      "spl_version": 3,
+      "published_date": "Nov 18, 2026",
+      "title": "ESCITALOPRAM TABLET, FILM COATED [AMERICAN HEALTH PACKAGING]",
+      "setid": "de803217-6d32-4ef8-afe7-02462f37bf0c",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/de803217-6d32-4ef8-afe7-02462f37bf0c.xml",
+      "downloaded_at": "2026-12-02T23:49:26.960189+00:00"
+    },
+    {
+      "query": "citalopram",
+      "spl_version": 9,
+      "published_date": "Nov 19, 2026",
+      "title": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [QPHARMA, INC.]",
+      "setid": "0a967468-3869-4c8c-849f-9fc3a8dcc489",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/0a967468-3869-4c8c-849f-9fc3a8dcc489.xml",
+      "downloaded_at": "2026-12-02T23:49:28.329911+00:00"
+    },
+    {
+      "query": "paroxetine",
+      "spl_version": 25,
+      "published_date": "Nov 26, 2026",
+      "title": "PAROXETINE (PAROXETINE HYDROCHLORIDE) TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+      "setid": "326e8ab0-6886-4749-9544-885b37070051",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/326e8ab0-6886-4749-9544-885b37070051.xml",
+      "downloaded_at": "2026-12-02T23:49:29.703550+00:00"
+    },
+    {
+      "query": "venlafaxine",
+      "spl_version": 8,
+      "published_date": "Nov 25, 2026",
+      "title": "VENLAFAXINE HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [QPHARMA, INC.]",
+      "setid": "9e745ad7-be4f-4369-be23-587e1154e4ab",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9e745ad7-be4f-4369-be23-587e1154e4ab.xml",
+      "downloaded_at": "2026-12-02T23:49:31.070549+00:00"
+    },
+    {
+      "query": "duloxetine",
+      "spl_version": 19,
+      "published_date": "Nov 30, 2026",
+      "title": "DULOXETINE CAPSULE, DELAYED RELEASE [REMEDYREPACK INC.]",
+      "setid": "ac903bda-76af-4aba-9c8a-ebf7066e05ee",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ac903bda-76af-4aba-9c8a-ebf7066e05ee.xml",
+      "downloaded_at": "2026-12-02T23:49:32.427550+00:00"
+    },
+    {
+      "query": "desvenlafaxine",
+      "spl_version": 3,
+      "published_date": "Nov 05, 2026",
+      "title": "DESVENLAFAXINE TABLET, EXTENDED RELEASE [BRYANT RANCH PREPACK]",
+      "setid": "643bfe62-7885-4db4-9fff-5d8552b53d14",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/643bfe62-7885-4db4-9fff-5d8552b53d14.xml",
+      "downloaded_at": "2026-12-02T23:49:33.822586+00:00"
+    },
+    {
+      "query": "bupropion",
+      "spl_version": 19,
+      "published_date": "Nov 27, 2026",
+      "title": "BUPROPION HYDROCHLORIDE TABLET, FILM COATED [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "867d3876-6974-4e89-bc45-9e60e84b401c",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/867d3876-6974-4e89-bc45-9e60e84b401c.xml",
+      "downloaded_at": "2026-12-02T23:49:35.140550+00:00"
+    },
+    {
+      "query": "mirtazapine",
+      "spl_version": 6,
+      "published_date": "Nov 30, 2026",
+      "title": "MIRTAZAPINE TABLET, FILM COATED [AMERICAN HEALTH PACKAGING]",
+      "setid": "3b7a5f44-8da6-4196-bb5d-8d2770af1b3a",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3b7a5f44-8da6-4196-bb5d-8d2770af1b3a.xml",
+      "downloaded_at": "2026-12-02T23:49:36.467552+00:00"
+    },
+    {
+      "query": "trazodone",
+      "spl_version": 1,
+      "published_date": "Nov 27, 2026",
+      "title": "TRAZODONE HYDROCHLORIDE TABLET [REMEDYREPACK INC.]",
+      "setid": "525bca86-54a1-4ae3-bce5-9082e41e513a",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/525bca86-54a1-4ae3-bce5-9082e41e513a.xml",
+      "downloaded_at": "2026-12-02T23:49:37.783551+00:00"
+    },
+    {
+      "query": "amitriptyline",
+      "spl_version": 3,
+      "published_date": "Nov 26, 2026",
+      "title": "AMITRIPTYLINE HYDROCHLORIDE TABLET, COATED [WESTMINSTER PHARMACEUTICALS, LLC]",
+      "setid": "d46ff585-7082-4a7c-a88f-2acf3be0f1d5",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/d46ff585-7082-4a7c-a88f-2acf3be0f1d5.xml",
+      "downloaded_at": "2026-12-02T23:49:39.105551+00:00"
+    },
+    {
+      "query": "nortriptyline",
+      "spl_version": 17,
+      "published_date": "Nov 16, 2026",
+      "title": "NORTRIPTYLINE HYDROCHLORIDE CAPSULE [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "ba4edb34-82ac-4c98-8abd-fd6176838c78",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ba4edb34-82ac-4c98-8abd-fd6176838c78.xml",
+      "downloaded_at": "2026-12-02T23:49:40.374550+00:00"
+    },
+    {
+      "query": "clomipramine",
+      "spl_version": 6,
+      "published_date": "Nov 19, 2026",
+      "title": "CLOMIPRAMINE HYDROCHLORIDE CAPSULE [MAJOR PHARMACEUTICALS]",
+      "setid": "eff91018-5a5e-4426-96ae-71ecd82273b7",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/eff91018-5a5e-4426-96ae-71ecd82273b7.xml",
+      "downloaded_at": "2026-12-02T23:49:41.713551+00:00"
+    },
+    {
+      "query": "fluvoxamine",
+      "spl_version": 18,
+      "published_date": "Oct 29, 2026",
+      "title": "FLUVOXAMINE MALEATE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "9972efbb-46cd-45b7-b71c-35032311b70c",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9972efbb-46cd-45b7-b71c-35032311b70c.xml",
+      "downloaded_at": "2026-12-02T23:49:43.069244+00:00"
+    },
+    {
+      "query": "buspirone",
+      "spl_version": 20,
+      "published_date": "Nov 18, 2026",
+      "title": "BUSPIRONE HYDROCHLORIDE TABLET [REMEDYREPACK INC.]",
+      "setid": "a9fc7091-b3ce-45fd-8d89-aeebdd81c327",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/a9fc7091-b3ce-45fd-8d89-aeebdd81c327.xml",
+      "downloaded_at": "2026-12-02T23:49:44.389873+00:00"
+    },
+    {
+      "query": "albuterol",
+      "spl_version": 10,
+      "published_date": "Oct 21, 2026",
+      "title": "ALBUTEROL SULFATE SOLUTION [NEPHRON PHARMACEUTICALS CORPORATION]",
+      "setid": "574824f3-51cc-4b94-9c10-e3204d8b19f8",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/574824f3-51cc-4b94-9c10-e3204d8b19f8.xml",
+      "downloaded_at": "2026-12-02T23:49:45.669902+00:00"
+    },
+    {
+      "query": "levalbuterol",
+      "spl_version": 1,
+      "published_date": "Aug 12, 2026",
+      "title": "LEVALBUTEROL (LEVALBUTEROL HYDROCHLORIDE) SOLUTION [REDPHARM DRUG]",
+      "setid": "58beb877-b94a-bbe0-e063-6294a90a7fe0",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/58beb877-b94a-bbe0-e063-6294a90a7fe0.xml",
+      "downloaded_at": "2026-12-02T23:49:46.990627+00:00"
+    },
+    {
+      "query": "budesonide",
+      "spl_version": 11,
+      "published_date": "Nov 23, 2026",
+      "title": "BUDESONIDE CAPSULE [PADAGIS US LLC]",
+      "setid": "3a18d5a7-04c5-4137-8155-70a8adc0a48b",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3a18d5a7-04c5-4137-8155-70a8adc0a48b.xml",
+      "downloaded_at": "2026-12-02T23:49:48.281732+00:00"
+    },
+    {
+      "query": "fluticasone",
+      "spl_version": 2,
+      "published_date": "Nov 26, 2026",
+      "title": "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
+      "setid": "531fac72-94c4-44e1-a40e-3719823e670e",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/531fac72-94c4-44e1-a40e-3719823e670e.xml",
+      "downloaded_at": "2026-12-02T23:49:49.627871+00:00"
+    },
+    {
+      "query": "tiotropium",
+      "spl_version": 10,
+      "published_date": "Nov 02, 2026",
+      "title": "TIOTROPIUM BROMIDE CAPSULE [LUPIN PHARMACEUTICALS, INC.]",
+      "setid": "496b38ee-45b6-4bb2-a35e-9023c3b73719",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/496b38ee-45b6-4bb2-a35e-9023c3b73719.xml",
+      "downloaded_at": "2026-12-02T23:49:50.917174+00:00"
+    },
+    {
+      "query": "zafirlukast",
+      "spl_version": 7,
+      "published_date": "Mar 17, 2026",
+      "title": "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]",
+      "setid": "baba507f-6557-4551-815c-9ab6606e4ee1",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/baba507f-6557-4551-815c-9ab6606e4ee1.xml",
+      "downloaded_at": "2026-12-02T23:49:52.202176+00:00"
+    },
+    {
+      "query": "amoxicillin",
+      "spl_version": 23,
+      "published_date": "Nov 30, 2026",
+      "title": "AMOXICILLIN POWDER, FOR SUSPENSION [A-S MEDICATION SOLUTIONS]",
+      "setid": "156ef8e9-b6e4-4512-865f-7139c90c8f9b",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/156ef8e9-b6e4-4512-865f-7139c90c8f9b.xml",
+      "downloaded_at": "2026-12-02T23:49:53.528175+00:00"
+    },
+    {
+      "query": "azithromycin",
+      "spl_version": 7,
+      "published_date": "Nov 23, 2026",
+      "title": "AZITHROMYCIN TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+      "setid": "a81212ef-76b6-4bd7-8706-3d2b05ee34f9",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/a81212ef-76b6-4bd7-8706-3d2b05ee34f9.xml",
+      "downloaded_at": "2026-12-02T23:49:54.896350+00:00"
+    },
+    {
+      "query": "doxycycline",
+      "spl_version": 15,
+      "published_date": "Nov 30, 2026",
+      "title": "DOXYCYCLINE HYCLATE TABLET, COATED [CARDINAL HEALTH 107, LLC]",
+      "setid": "53deb73a-c828-46e8-994e-d84e3bf8dc98",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/53deb73a-c828-46e8-994e-d84e3bf8dc98.xml",
+      "downloaded_at": "2026-12-02T23:49:56.206350+00:00"
+    },
+    {
+      "query": "cephalexin",
+      "spl_version": 9,
+      "published_date": "Nov 26, 2026",
+      "title": "CEPHALEXIN CAPSULE [A-S MEDICATION SOLUTIONS]",
+      "setid": "ee0603a5-0758-4968-89e3-1aa95e9967f2",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ee0603a5-0758-4968-89e3-1aa95e9967f2.xml",
+      "downloaded_at": "2026-12-02T23:49:57.484352+00:00"
+    },
+    {
+      "query": "ciprofloxacin",
+      "spl_version": 18,
+      "published_date": "Nov 30, 2026",
+      "title": "CIPROFLOXACIN TABLET, FILM COATED [PD-RX PHARMACEUTICALS, INC.]",
+      "setid": "2491e6a9-3415-43b9-b31b-67331f52806a",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/2491e6a9-3415-43b9-b31b-67331f52806a.xml",
+      "downloaded_at": "2026-12-02T23:49:58.858623+00:00"
+    },
+    {
+      "query": "levofloxacin",
+      "spl_version": 11,
+      "published_date": "Nov 23, 2026",
+      "title": "LEVOFLOXACIN TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+      "setid": "794d69ae-5e24-49c5-a9ba-096e9128e8ca",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/794d69ae-5e24-49c5-a9ba-096e9128e8ca.xml",
+      "downloaded_at": "2026-12-02T23:50:00.225404+00:00"
+    },
+    {
+      "query": "clindamycin",
+      "spl_version": 23,
+      "published_date": "Nov 19, 2026",
+      "title": "CLINDAMYCIN PHOSPHATE CREAM [MYLAN PHARMACEUTICALS INC.]",
+      "setid": "b52bdaf7-3b54-4165-9ab0-9dfa08170e47",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/b52bdaf7-3b54-4165-9ab0-9dfa08170e47.xml",
+      "downloaded_at": "2026-12-02T23:50:02.118408+00:00"
+    },
+    {
+      "query": "metronidazole",
+      "spl_version": 2,
+      "published_date": "Nov 30, 2026",
+      "title": "METRONIDAZOLE CREAM [AUROBINDO PHARMA LIMITED]",
+      "setid": "0b6f6fbd-0292-4c48-a4ae-c24b5f0c8f74",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/0b6f6fbd-0292-4c48-a4ae-c24b5f0c8f74.xml",
+      "downloaded_at": "2026-12-02T23:50:03.377162+00:00"
+    },
+    {
+      "query": "nitrofurantoin",
+      "spl_version": 3,
+      "published_date": "Nov 13, 2026",
+      "title": "NITROFURANTOIN MACROCRYSTALS CAPSULE [AMERICAN HEALTH PACKAGING]",
+      "setid": "ce4afef1-22c1-4a1c-a102-a32fb6a2e045",
+      "xml_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ce4afef1-22c1-4a1c-a102-a32fb6a2e045.xml",
+      "downloaded_at": "2026-12-02T23:50:05.209774+00:00"
+    }
+  ],
+  "failures": []
+}

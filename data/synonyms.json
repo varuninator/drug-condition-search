@@ -1,0 +1,6 @@
+[
+  {"terms": ["high blood pressure", "hypertension"], "source_url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"},
+  {"terms": ["heart attack", "myocardial infarction"], "source_url": "https://www.nhlbi.nih.gov/health/heart-attack"},
+  {"terms": ["depression", "major depression", "major depressive disorder", "clinical depression", "mdd"], "source_url": "https://medlineplus.gov/download/genetics/condition/depression.pdf", "note": "Pilot retrieval mapping to major depression; not all depressive conditions are equivalent."},
+  {"terms": ["ocd", "obsessive compulsive disorder"], "source_url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"}
+]

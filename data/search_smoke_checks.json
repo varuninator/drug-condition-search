@@ -1,0 +1,190 @@
+{
+  "migraine": {
+    "keyword": {
+      "matches": 9,
+      "top_3": [
+        "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+        "ELETRIPTAN HYDROBROMIDE TABLET, FILM COATED [APNAR PHARMA LP]",
+        "FROVATRIPTAN (FROVATRIPTAN SUCCINATE) TABLET, FILM COATED [INGENUS PHARMACEUTICALS, LLC]"
+      ]
+    },
+    "tfidf": {
+      "matches": 9,
+      "top_3": [
+        "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+        "NARATRIPTAN TABLET [ASCLEMED USA INC.]",
+        "ZOLMITRIPTAN TABLET, FILM COATED [BLUEPOINT LABORATORIES]"
+      ]
+    },
+    "bm25": {
+      "matches": 9,
+      "top_3": [
+        "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+        "NARATRIPTAN TABLET [ASCLEMED USA INC.]",
+        "ZOLMITRIPTAN TABLET, FILM COATED [BLUEPOINT LABORATORIES]"
+      ]
+    },
+    "expanded_bm25": {
+      "matches": 9,
+      "top_3": [
+        "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+        "NARATRIPTAN TABLET [ASCLEMED USA INC.]",
+        "ZOLMITRIPTAN TABLET, FILM COATED [BLUEPOINT LABORATORIES]"
+      ]
+    }
+  },
+  "hypertension": {
+    "keyword": {
+      "matches": 19,
+      "top_3": [
+        "AMLODIPINE BESYLATE TABLET [REMEDYREPACK INC.]",
+        "ATENOLOL TABLET [QPHARMA INC]",
+        "BENAZEPRIL HYDROCHLORIDE TABLET, COATED [PD-RX PHARMACEUTICALS, INC.]"
+      ]
+    },
+    "tfidf": {
+      "matches": 19,
+      "top_3": [
+        "BISOPROLOL FUMARATE TABLET [ANI PHARMACEUTICALS, INC.]",
+        "DILTIAZEM HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [UPSHER-SMITH LABORATORIES, LLC]",
+        "LOSARTAN POTASSIUM TABLET, FILM COATED [REMEDYREPACK INC.]"
+      ]
+    },
+    "bm25": {
+      "matches": 19,
+      "top_3": [
+        "LOSARTAN POTASSIUM TABLET, FILM COATED [REMEDYREPACK INC.]",
+        "BISOPROLOL FUMARATE TABLET [ANI PHARMACEUTICALS, INC.]",
+        "IRBESARTAN TABLET [BRYANT RANCH PREPACK]"
+      ]
+    },
+    "expanded_bm25": {
+      "matches": 19,
+      "top_3": [
+        "BENAZEPRIL HYDROCHLORIDE TABLET, COATED [PD-RX PHARMACEUTICALS, INC.]",
+        "OLMESARTAN MEDOXOMIL TABLET, COATED OLMESARTAN MEDOXOMIL TABLET, COATED [INVENTIA HEALTHCARE LIMITED]",
+        "IRBESARTAN TABLET [BRYANT RANCH PREPACK]"
+      ]
+    }
+  },
+  "type 2 diabetes": {
+    "keyword": {
+      "matches": 18,
+      "top_3": [
+        "ACARBOSE TABLET [CHARTWELL RX, LLC]",
+        "ATORVASTATIN CALCIUM TABLET, FILM COATED [REMEDYREPACK INC.]",
+        "DAPAGLIFLOZIN TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]"
+      ]
+    },
+    "tfidf": {
+      "matches": 55,
+      "top_3": [
+        "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]",
+        "REPAGLINIDE TABLET [BRYANT RANCH PREPACK]"
+      ]
+    },
+    "bm25": {
+      "matches": 55,
+      "top_3": [
+        "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "DAPAGLIFLOZIN TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]"
+      ]
+    },
+    "expanded_bm25": {
+      "matches": 55,
+      "top_3": [
+        "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "DAPAGLIFLOZIN TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]"
+      ]
+    }
+  },
+  "depression": {
+    "keyword": {
+      "matches": 3,
+      "top_3": [
+        "AMITRIPTYLINE HYDROCHLORIDE TABLET, COATED [WESTMINSTER PHARMACEUTICALS, LLC]",
+        "LAMOTRIGINE TABLET, CHEWABLE [AUROBINDO PHARMA LIMITED]",
+        "NORTRIPTYLINE HYDROCHLORIDE CAPSULE [PD-RX PHARMACEUTICALS, INC.]"
+      ]
+    },
+    "tfidf": {
+      "matches": 3,
+      "top_3": [
+        "AMITRIPTYLINE HYDROCHLORIDE TABLET, COATED [WESTMINSTER PHARMACEUTICALS, LLC]",
+        "NORTRIPTYLINE HYDROCHLORIDE CAPSULE [PD-RX PHARMACEUTICALS, INC.]",
+        "LAMOTRIGINE TABLET, CHEWABLE [AUROBINDO PHARMA LIMITED]"
+      ]
+    },
+    "bm25": {
+      "matches": 3,
+      "top_3": [
+        "AMITRIPTYLINE HYDROCHLORIDE TABLET, COATED [WESTMINSTER PHARMACEUTICALS, LLC]",
+        "NORTRIPTYLINE HYDROCHLORIDE CAPSULE [PD-RX PHARMACEUTICALS, INC.]",
+        "LAMOTRIGINE TABLET, CHEWABLE [AUROBINDO PHARMA LIMITED]"
+      ]
+    },
+    "expanded_bm25": {
+      "matches": 14,
+      "top_3": [
+        "MIRTAZAPINE TABLET, FILM COATED [AMERICAN HEALTH PACKAGING]",
+        "BUPROPION HYDROCHLORIDE TABLET, FILM COATED [PD-RX PHARMACEUTICALS, INC.]",
+        "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [QPHARMA, INC.]"
+      ]
+    }
+  },
+  "asthma": {
+    "keyword": {
+      "matches": 3,
+      "top_3": [
+        "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
+        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+        "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]"
+      ]
+    },
+    "tfidf": {
+      "matches": 3,
+      "top_3": [
+        "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]",
+        "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
+        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]"
+      ]
+    },
+    "bm25": {
+      "matches": 3,
+      "top_3": [
+        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+        "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
+        "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]"
+      ]
+    },
+    "expanded_bm25": {
+      "matches": 3,
+      "top_3": [
+        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+        "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
+        "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]"
+      ]
+    }
+  },
+  "zzunknown": {
+    "keyword": {
+      "matches": 0,
+      "top_3": []
+    },
+    "tfidf": {
+      "matches": 0,
+      "top_3": []
+    },
+    "bm25": {
+      "matches": 0,
+      "top_3": []
+    },
+    "expanded_bm25": {
+      "matches": 0,
+      "top_3": []
+    }
+  }
+}
