@@ -1,0 +1,35 @@
+{
+  "records": 500,
+  "preserved_original_records": 100,
+  "added_records": 400,
+  "eligible_new_moieties": 527,
+  "archive": "dm_spl_monthly_update_nov2026.zip",
+  "archive_md5": "f0d7dda24b66020968ddc16165c77420",
+  "normalization": "One SPL activeMoiety UNII per document; require one active ingredient UNII. No heuristic salt stripping.",
+  "selection": "Preserve original records; newest effective date per new moiety; fixed SHA256 ordering to target.",
+  "skipped": {
+    "already_in_original_corpus": 601,
+    "multiple_or_unknown_ingredients": 248,
+    "missing_or_short_indications": 319
+  },
+  "errors": [
+    {
+      "member": "prescription/20261114_b28d71c9-b258-4d88-81e5-c84cd4981a82.zip",
+      "error": "Bad CRC-32 for file 'prescription/20261114_b28d71c9-b258-4d88-81e5-c84cd4981a82.zip'"
+    }
+  ],
+  "evaluation_status": "Previous 100-document metrics do not apply; expanded judgments required.",
+  "archive_integrity": "FAILED: changing MD5 readings and one CRC error. Used only for candidate selection; all 400 additions re-fetched from official API.",
+  "resolved_online_failures": [
+    {
+      "setid": "9bfd8ac7-57e2-4c9d-add8-26502cfb54a8",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "online_verification_failures": [],
+  "replacement": {
+    "old_setid": "9bfd8ac7-57e2-4c9d-add8-26502cfb54a8",
+    "new_setid": "311a12f4-e5b3-4959-ab84-3d0eb6558d13",
+    "reason": "Original returned HTTP 404; same active moiety verified"
+  }
+}

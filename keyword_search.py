@@ -5,7 +5,8 @@ import csv
 import re
 from pathlib import Path
 
-DEFAULT_DATA = Path(__file__).resolve().parent / "data" / "drugs.csv"
+DATASET_FILENAME = "final_dataset_500Records.csv"
+DEFAULT_DATA = Path(__file__).resolve().parent / "data" / DATASET_FILENAME
 
 
 def tokenize(text):

@@ -1,0 +1,212 @@
+[
+  {
+    "topic": "hypertension",
+    "drug": "dorzolamide",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "amiloride",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "bosentan anhydrous",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "treprostinil",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "brimonidine",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "tamsulosin",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "silodosin",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "phentermine",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "selexipag",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "carteolol",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "hypertension",
+    "drug": "travoprost",
+    "before": "1",
+    "after": "0",
+    "reason": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "lorazepam",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "lurasidone",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "paliperidone",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "quetiapine",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "4-hydroxybutanoic acid",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "naloxone",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "midazolam",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "depression",
+    "drug": "lithium cation",
+    "before": "1",
+    "after": "0",
+    "reason": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "gerd",
+    "drug": "capecitabine",
+    "before": "1",
+    "after": "0",
+    "reason": "Reflux disease or associated esophagitis. Gastroesophageal junction cancer is not reflux disease. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "gerd",
+    "drug": "durvalumab",
+    "before": "1",
+    "after": "0",
+    "reason": "Reflux disease or associated esophagitis. Gastroesophageal junction cancer is not reflux disease. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "gerd",
+    "drug": "pembrolizumab",
+    "before": "1",
+    "after": "0",
+    "reason": "Reflux disease or associated esophagitis. Gastroesophageal junction cancer is not reflux disease. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "gerd",
+    "drug": "trastuzumab",
+    "before": "1",
+    "after": "0",
+    "reason": "Reflux disease or associated esophagitis. Gastroesophageal junction cancer is not reflux disease. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "epilepsy",
+    "drug": "fludeoxyglucose f-18",
+    "before": "1",
+    "after": "0",
+    "reason": "Epileptic seizure treatment, including adjunct use. Exclude seizure-focus imaging, trial-exclusion statements and eclampsia seizures. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "epilepsy",
+    "drug": "ciclopirox",
+    "before": "1",
+    "after": "0",
+    "reason": "Epileptic seizure treatment, including adjunct use. Exclude seizure-focus imaging, trial-exclusion statements and eclampsia seizures. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "epilepsy",
+    "drug": "magnesium cation",
+    "before": "1",
+    "after": "0",
+    "reason": "Epileptic seizure treatment, including adjunct use. Exclude seizure-focus imaging, trial-exclusion statements and eclampsia seizures. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "asthma",
+    "drug": "theophylline anhydrous",
+    "before": "1",
+    "after": "0",
+    "reason": "Explicit long-term maintenance/prophylaxis. Exclude acute IV theophylline, COPD-only formulations and systemic steroids without an explicit maintenance indication in this selected label. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "asthma",
+    "drug": "prednisolone",
+    "before": "1",
+    "after": "0",
+    "reason": "Explicit long-term maintenance/prophylaxis. Exclude acute IV theophylline, COPD-only formulations and systemic steroids without an explicit maintenance indication in this selected label. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "asthma",
+    "drug": "arformoterol",
+    "before": "1",
+    "after": "0",
+    "reason": "Explicit long-term maintenance/prophylaxis. Exclude acute IV theophylline, COPD-only formulations and systemic steroids without an explicit maintenance indication in this selected label. No qualifying indication under this scope; source-screened negative."
+  },
+  {
+    "topic": "asthma",
+    "drug": "formoterol",
+    "before": "1",
+    "after": "0",
+    "reason": "Explicit long-term maintenance/prophylaxis. Exclude acute IV theophylline, COPD-only formulations and systemic steroids without an explicit maintenance indication in this selected label. No qualifying indication under this scope; source-screened negative."
+  }
+]

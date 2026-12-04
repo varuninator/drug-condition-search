@@ -1,130 +1,97 @@
-# DailyMed pilot dataset
+# Drug-Condition Search
 
-`collect_data.py` uses Python 3.10+ and only the standard library. No extra installation is needed.
+A CS410 information-retrieval project that searches 500 DailyMed prescription labels. Enter a condition to retrieve drugs, or enter a drug to inspect condition candidates and original indication text. This is an educational text-search tool, not a prescribing tool.
 
-Run `python collect_data.py` to collect one human prescription label for each of ten default generic-name queries. Output paths default to the `data` folder beside the script, regardless of the terminal's working directory.
+## Start here
 
-Outputs:
-- `data/drugs.csv`: source SET ID, actual label title, indication text, source link.
-- `data/raw/`: downloaded label XML and search responses.
-- `data/collection_manifest.json`: queries, selected label metadata, download times, failures.
-
-Custom example: `python collect_data.py --drugs lisinopril metformin --output-dir pilot_data`
-
-A populated CSV is protected unless `--overwrite` is supplied. That flag replaces the dataset, rather than appending. A partial run saves successful records and returns exit code 1 with failures listed in the manifest. A run with no successes leaves the CSV unchanged. Raw files are retained across runs; the manifest identifies the current collection.
-
-The collector checks up to ten candidate labels per query (adjust with `--max-candidates`, maximum 100), preferring titles beginning with the generic name. It extracts sections coded `34067-9` and their nested text, retaining wording with normalized whitespace. It excludes other label sections and duplicate SET IDs. This is a small convenience sample, not an exhaustive or clinically validated drug database. Inspect the actual selected titles for combination products and formulations; the API search alone does not guarantee exact ingredient matching. Indication text can contain restrictions and negative statements, so keyword matches are not automatically confirmed treatment relationships.
-
-Before evaluating search, review each source, expand the corpus, and independently label query relevance. Do not infer all indications for an ingredient from one selected formulation.
-
-The collector also requires exactly one distinct active ingredient name in the XML, skipping combination products and labels without identifiable active ingredients.
-
-API references:
-- https://dailymed.nlm.nih.gov/dailymed/webservices-help/v2/spls_api.cfm
-- https://dailymed.nlm.nih.gov/dailymed/webservices-help/v2/spls_setid_api.cfm
-
-## Basic keyword search
-
-From a PowerShell terminal in Desktop\CS410:
+Python 3.10 or newer is required (verified on Windows with Python 3.10.7). From the project folder:
 
 ```powershell
-.\.venv\Scripts\python.exe keyword_search.py
-.\.venv\Scripts\python.exe keyword_search.py migraine
-.\.venv\Scripts\python.exe keyword_search.py "major depressive disorder"
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-With no query, the script prompts repeatedly; type `quit` to exit. Use `--limit 5` to show at most five results, or `--data PATH` to search a different CSV. No network or extra packages are needed.
+Open http://localhost:8501 if it does not open automatically. Stop the app with Ctrl+C. On macOS/Linux, replace `.venv\Scripts\python.exe` with `.venv/bin/python`.
 
-This is a Boolean AND baseline: every query word must occur somewhere in the indication text. Matching is case-insensitive and uses whole words; punctuation/hyphens separate tokens. Word order does not matter. There is no stemming, synonym expansion, stopword removal, or relevance score. Results are sorted alphabetically, with SET ID as a tie-breaker, for reproducible later evaluation.
+The CSV, manifest and synonym dictionary are bundled; no API key or download is required to run searches. Network access is needed only for installation and opening DailyMed links. Do not create or download a new dataset to start the app.
 
-Each result displays original paragraphs covering the query terms and the source link. Full matching paragraphs retain qualifications and negative statements. Text matches can still be clinically irrelevant: for example, a condition can appear in a limitation or background discussion. Independently judge relevance before evaluation. `depression` can miss labels using `depressive disorder`; later synonym expansion will address vocabulary differences.
+## Try it
 
-## TF-IDF ranked search
+1. Select **Condition → Drugs**, enter `migraine`, and press **Search**. All four methods find 12 matching labels; ranking differs.
+2. Try `depression` with BM25, then BM25 + Synonyms. Resubmit after changing the method. The app shows added terms, evidence, scores and source links.
+3. Select **Drug → Conditions**, enter `fluoxetine`, and open its condition evidence.
+4. Enter `migrane` to demonstrate that spelling correction is not implemented.
+
+Scores measure textual relevance, not treatment suitability. Reverse lookup is rule-based and incomplete; read evidence for age, formulation, prevention vs treatment and restrictions.
+
+## Active files
+
+| File/folder | Purpose |
+|---|---|
+| `app.py` | Streamlit interface |
+| `data/final_dataset_500Records.csv` | **The active 500-record dataset** |
+| `data/collection_manifest.json` | Drug-name aliases and source provenance |
+| `data/synonyms.json` | Four curated synonym groups |
+| `keyword_search.py`, `tfidf_search.py`, `bm25_search.py`, `expanded_search.py` | Four condition-search methods |
+| `query_expansion.py` | Phrase-aware synonym expansion |
+| `drug_lookup.py` | Drug-name matching and rule-based condition extraction |
+| `evaluation.py` | Reproduce metrics from the saved judgments |
+| `evaluation_data/` | 20 queries, 5,000 topic/document judgments and review decisions |
+| `evaluation_results/` | Current report, chart, metrics and full rankings |
+| `tests/` | Retrieval, extraction, evaluation and interface regression tests |
+| `docs/PRESENTATION_AND_TUTORIAL.md` | Slide outline, recording script and submission checklist |
+| `docs/VERIFICATION.md` | Verification findings and remaining limitations |
+| `collect_data.py`, `import_archive.py` | Optional data collection/XML verification tools |
+| `data/raw/` | Local source XML; not required to run the app, excluded from Git |
+| `backups/` | Superseded files; excluded from Git and not used by the app |
+
+## How it works
+
+Only **Indications and Usage** text is indexed. All methods share lowercase whole-word tokenization; punctuation separates words. No stemming, spelling correction, neural model, or external language-model API is used.
+
+- **Keyword:** every query token must occur; ties sort alphabetically by title, then SET ID.
+- **TF-IDF:** document-frequency weighting and cosine similarity. The vocabulary and IDF are fitted to documents, never to queries. Zero-score results are excluded.
+- **BM25:** `rank-bm25` BM25Okapi with `k1=1.5`, `b=0.75`, `epsilon=0.25`; frequency saturation and document-length normalization. Lexical matches are retained even if a small-corpus IDF produces a zero/negative score.
+- **BM25 + Synonyms:** a recognized phrase adds related words; each recognized concept must have a complete alias phrase in the result. Synonyms do not establish a positive treatment relationship or detect all negation.
+- **Reverse lookup:** matches drug names, then searches affirmative indication passages using a controlled vocabulary and negation/list rules. It detects at least one candidate for **412/500 labels (82.4% coverage)**. Coverage is not accuracy. Unrecognized labels display their full indication text.
+
+The application caches indices and invalidates them when the CSV, manifest or synonym file changes. Original evidence and DailyMed links remain visible.
+
+## Dataset
+
+The corpus preserves 100 pilot labels and adds 400 records selected from the November 2026 DailyMed update. It requires one active ingredient and one active-moiety UNII per record, removes duplicate moieties and exact text duplicates, and retains one selected formulation. Active-moiety grouping does not imply clinical interchangeability.
+
+The ZIP later produced inconsistent checksums and a CRC error, so all 400 additions were re-fetched from the official API; one unavailable SET ID was replaced by a same-moiety label. All 500 records were checked against saved XML. See `data/import_report.json` and `data/DATASET_REVIEW.md`. The sample is not representative of all medications.
+
+Sources: [DailyMed](https://dailymed.nlm.nih.gov/), [SPL API](https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm). Label-specific URLs and XML hashes are retained. Code and third-party label text have separate provenance; no blanket license for third-party content is asserted here.
+
+## Evaluation results
+
+20 query strings cover ten topics, each with technical and alternate wording. The 5,000 explicit topic/document judgments were source-screened and adjudicated by an assistant; **independent human review is pending**. Thirty phrase-only judgments were corrected during verification (e.g. a drug explicitly not indicated for asthma is not relevant to asthma maintenance).
+
+| Method | Precision@5 | Recall@10 |
+|---|---:|---:|
+| Keyword | 72.0% | 55.7% |
+| TF-IDF | 86.0% | 66.4% |
+| BM25 | 85.0% | 68.5% |
+| BM25 + Synonyms | 88.0% | 69.3% |
+
+Precision@K divides relevant top-K hits by K, including unfilled slots. Recall@K divides them by all judged-relevant records for that topic in the corpus. Metrics are macro-averaged across queries. The report also includes P@10, R@5, and wording splits.
+
+These are **provisional development-benchmark results**, not validated clinical accuracy or proof of a universally best method. Queries overlap development examples; the two wordings per topic are correlated. Topic scope and absence-screened negative judgments need human review. The old 96% figure came from phrase-only candidates and is superseded.
 
 ```powershell
-.\.venv\Scripts\python.exe tfidf_search.py
-.\.venv\Scripts\python.exe tfidf_search.py migraine
-.\.venv\Scripts\python.exe tfidf_search.py "major depressive disorder" --limit 5
+.\.venv\Scripts\python.exe evaluation.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Uses the installed scikit-learn package and the same CSV and tokenization as keyword search. The index is built once at startup. Each document becomes a vector of term frequencies weighted by inverse document frequency: idf = log((1 + number_of_documents) / (1 + document_frequency)) + 1. Vectors are L2-normalized, and cosine similarity ranks results in descending order. Equal scores use alphabetical title then SET ID. Only positive-score documents are returned.
+Do not regenerate judgments from keyword matches. Review and edit `evaluation_data/relevance_judgments.csv`, retain reasons/evidence, then rerun `evaluation.py`. A corpus hash check prevents using judgments with a different dataset.
 
-Unlike the Boolean AND baseline, a result can match just some query words. Terms absent from the corpus are ignored; an entirely unknown query returns no results. Scores measure textual similarity, not clinical relevance, confidence, or treatment suitability. No synonyms, stemming, or spelling correction are implemented. Query transformation never refits the document vocabulary or IDF. The two methods differ in both ranking and match inclusion; account for this when comparing evaluation results.
-
-For reuse in evaluation or a future interface: `TfidfSearch(documents).search(query)` returns records with an added numeric `score`. Use `load_documents` from `keyword_search.py` to load the CSV.
-
-## BM25 ranked search
+Optional XML audit (requires the local `data/raw` files):
 
 ```powershell
-.\.venv\Scripts\python.exe bm25_search.py
-.\.venv\Scripts\python.exe bm25_search.py migraine
-.\.venv\Scripts\python.exe bm25_search.py "major depressive disorder" --limit 5
+.\.venv\Scripts\python.exe import_archive.py --verify-only --output data
 ```
 
-Uses the installed rank-bm25 package, BM25Okapi with k1=1.5, b=0.75, epsilon=0.25, and the same document tokenization as the other methods. The index is built once at startup. BM25 weights query words by rarity, gives diminishing returns for repeated occurrences, and adjusts for document length relative to the average.
-
-Results must contain at least one query word; they are sorted by descending BM25 score, then title and SET ID. Scores are not probabilities and cannot be numerically compared to TF-IDF scores. Repeated query tokens contribute repeatedly. Unknown tokens contribute nothing. No synonyms or spelling correction are included yet.
-
-This library uses idf = log((N-df+0.5)/(df+0.5)), replacing negative IDFs with epsilon times the average IDF. In very small corpora, scores can be zero or negative. Actual matching records are retained even in that case; records without any matching word are excluded. This behavior matters when evaluating or changing the corpus.
-
-For reuse: `BM25Search(documents).search(query)` returns records with an added numeric `score`. Supporting passages remain verbatim paragraphs from the dataset. Text relevance does not establish treatment suitability.
-
-## BM25 with synonym expansion
-
-```powershell
-.\.venv\Scripts\python.exe expanded_search.py
-.\.venv\Scripts\python.exe expanded_search.py depression
-.\.venv\Scripts\python.exe expanded_search.py "high blood pressure"
-```
-
-Four small, manually curated groups live in data/synonyms.json, each with an authoritative source URL: hypertension/high blood pressure, myocardial infarction/heart attack, major depression terminology, and OCD. Depression is a pilot retrieval mapping to major depression, not a claim that every depressive condition is interchangeable. Add carefully sourced groups as the corpus grows, and freeze the dictionary before final evaluation.
-
-The expander matches contiguous whole-token phrases in the original query, ignoring capitalization and punctuation. A recognized phrase activates its group in either direction. Newly added words are included once, avoiding repeated boosts from shared words in multiple aliases. Original query tokens (including repetitions) are preserved. Expansion is one pass, so added terms never trigger further groups. The displayed expanded query is a bag of words, not a grammatical sentence. No spelling correction or automatic medical understanding is implemented.
-
-The unchanged BM25 baseline scores the expanded tokens with equal weight. Documents may match any token, including general words such as disorder; expansion can improve recall but also introduce false positives. Scores and result counts do not establish improved accuracy. Compare all methods against independently judged queries later. The displayed source passages use the expanded tokens, making synonym matches visible.
-
-`ExpandedBM25Search(documents).search(query)` returns scored records; `.expand(query)` returns the original query, added phrases, and expanded query. Unrecognized queries produce the same scores and ordering as plain BM25. `--synonyms PATH`, `--data PATH`, and `--limit N` are supported.
-
-## Active 100-drug dataset
-
-The reviewed 100-drug dataset is now active in data/drugs.csv. All search scripts use it by default. A staging copy remains in data_100. Example:
-
-```powershell
-.\.venv\Scripts\python.exe expanded_search.py migraine
-```
-
-All 100 records have distinct SET IDs, distinct active ingredient names, and distinct indication texts. Each record was checked against its saved XML. See data/DATASET_REVIEW.md for the inventory and limitations, dataset_review.json for hashes and excerpts, and search_smoke_checks.json for functionality results. All label titles and opening excerpts were inspected, with additional passage inspection for short introductions. This is not a full clinical review or effectiveness evaluation.
-
-Formulations matter: the selected metoprolol is an injection, budesonide a delayed-release capsule, mesalamine a rectal suspension, clindamycin a vaginal cream, and metronidazole a topical cream. Their indications cannot be generalized to every formulation. Source formatting artifacts and repeated summary/detail passages are retained. The synonym dictionary is unchanged and can produce weak matches from broad added words.
-
-The original ten-record dataset and XML are backed up in data/backups/pilot_10. The original collector still defaults to ten drugs; avoid collect_data.py --overwrite unless intentionally replacing the corpus.
-
-To reproduce into a fresh directory and validate:
-
-```powershell
-.\.venv\Scripts\python.exe expand_dataset.py --source data/backups/pilot_10 --output data_rebuilt
-.\.venv\Scripts\python.exe review_dataset.py --data data_rebuilt
-.\.venv\Scripts\python.exe check_searches.py --project . --data data_rebuilt
-```
-
-Expansion resumes saved progress. Current DailyMed labels may change, so preserve the downloaded snapshot for evaluation. Ranking scores change when the corpus grows.
-
-
-### Synonym matching refinement
-
-Recognized synonym queries now require at least one complete alias phrase in a label for each activated synonym group. A match on an isolated word such as disorder or clinical no longer qualifies. Hyphens and case are normalized using the shared tokenizer. For multiple recognized concepts, each must have a matching alias; phrases may still occur in negative statements, so this is not a clinical assertion detector. Queries without recognized synonyms retain the original BM25 behavior. Candidate scores still use the expanded bag of words and are sorted by BM25. This supersedes the earlier statement that any expansion token alone can qualify a result. The command-line interface applies the same filter as the reusable search API.
-
-## Drug-to-conditions lookup
-
-```powershell
-.\.venv\Scripts\python.exe drug_lookup.py
-.\.venv\Scripts\python.exe drug_lookup.py fluoxetine
-```
-
-Enter a generic drug name; quit exits the interactive prompt. Names use whole-token, case-insensitive phrase matching against label titles and (when available) the collection manifest. Partial-word autocomplete and spelling correction are not supported. --data PATH selects another CSV.
-
-The rule-based extractor uses the explicit CONDITIONS vocabulary in drug_lookup.py and affirmative indication sentences, not every condition mention. It excludes recognized negative phrases and Limitations of Use blocks. Each output condition includes original evidence and the source label. It detects at least one condition in 97 of the current 100 labels; this is coverage, not accuracy. Unrecognized records display the indication text for manual reading. Test examples: sumatriptan gives migraine and cluster headache; fluoxetine gives major depressive disorder, OCD, panic disorder and bulimia nervosa; metformin gives type 2 diabetes mellitus.
-
-This is conservative candidate extraction, not a validated clinical relationship database. The vocabulary and rule-based negation handling are incomplete. It may miss conditions, mishandle complex sentences, or include risk-reduction mentions. Read the evidence for treatment versus prevention, age, formulation and other qualifiers. The returned condition names alone do not encode those distinctions. Do not use these outputs as automatic relevance ground truth for retrieval evaluation.
-
-Reusable functions: lookup(documents, query, aliases=None) returns matching labels with a conditions list; extract_conditions(text) returns condition names and evidence passages. All existing condition-search methods are unchanged.
+The app and tests do not require the multi-gigabyte ZIP or local backups. Do not publish `.venv`, source archives, or backups. Start the presentation and tutorial from `docs/PRESENTATION_AND_TUTORIAL.md` after reading the remaining caveats in `docs/VERIFICATION.md`.

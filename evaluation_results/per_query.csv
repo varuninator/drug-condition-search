@@ -1,0 +1,81 @@
+query_id,topic,wording,query,method,relevant_total,retrieved_total,P@5,R@5,P@10,R@10
+q01,hypertension,technical,hypertension,Keyword,33,44,0.8,0.12121212121212122,0.6,0.18181818181818182
+q01,hypertension,technical,hypertension,TF-IDF,33,44,1.0,0.15151515151515152,0.9,0.2727272727272727
+q01,hypertension,technical,hypertension,BM25,33,44,0.4,0.06060606060606061,0.5,0.15151515151515152
+q01,hypertension,technical,hypertension,BM25 + Synonyms,33,44,1.0,0.15151515151515152,1.0,0.30303030303030304
+q02,hypertension,alternate,high blood pressure,Keyword,33,17,1.0,0.15151515151515152,1.0,0.30303030303030304
+q02,hypertension,alternate,high blood pressure,TF-IDF,33,76,1.0,0.15151515151515152,1.0,0.30303030303030304
+q02,hypertension,alternate,high blood pressure,BM25,33,76,1.0,0.15151515151515152,1.0,0.30303030303030304
+q02,hypertension,alternate,high blood pressure,BM25 + Synonyms,33,44,1.0,0.15151515151515152,1.0,0.30303030303030304
+q03,migraine,technical,migraine,Keyword,12,12,1.0,0.4166666666666667,1.0,0.8333333333333334
+q03,migraine,technical,migraine,TF-IDF,12,12,1.0,0.4166666666666667,1.0,0.8333333333333334
+q03,migraine,technical,migraine,BM25,12,12,1.0,0.4166666666666667,1.0,0.8333333333333334
+q03,migraine,technical,migraine,BM25 + Synonyms,12,12,1.0,0.4166666666666667,1.0,0.8333333333333334
+q04,migraine,alternate,migraine headache,Keyword,12,9,1.0,0.4166666666666667,0.9,0.75
+q04,migraine,alternate,migraine headache,TF-IDF,12,12,1.0,0.4166666666666667,1.0,0.8333333333333334
+q04,migraine,alternate,migraine headache,BM25,12,12,1.0,0.4166666666666667,1.0,0.8333333333333334
+q04,migraine,alternate,migraine headache,BM25 + Synonyms,12,12,1.0,0.4166666666666667,1.0,0.8333333333333334
+q05,depression,technical,major depressive disorder,Keyword,22,18,1.0,0.22727272727272727,0.9,0.4090909090909091
+q05,depression,technical,major depressive disorder,TF-IDF,22,59,1.0,0.22727272727272727,1.0,0.45454545454545453
+q05,depression,technical,major depressive disorder,BM25,22,59,1.0,0.22727272727272727,1.0,0.45454545454545453
+q05,depression,technical,major depressive disorder,BM25 + Synonyms,22,25,0.8,0.18181818181818182,0.9,0.4090909090909091
+q06,depression,alternate,depression,Keyword,22,11,0.6,0.13636363636363635,0.7,0.3181818181818182
+q06,depression,alternate,depression,TF-IDF,22,11,0.8,0.18181818181818182,0.8,0.36363636363636365
+q06,depression,alternate,depression,BM25,22,11,0.6,0.13636363636363635,0.8,0.36363636363636365
+q06,depression,alternate,depression,BM25 + Synonyms,22,25,0.8,0.18181818181818182,0.9,0.4090909090909091
+q07,ocd,technical,obsessive compulsive disorder,Keyword,5,5,1.0,1.0,0.5,1.0
+q07,ocd,technical,obsessive compulsive disorder,TF-IDF,5,41,0.8,0.8,0.5,1.0
+q07,ocd,technical,obsessive compulsive disorder,BM25,5,41,1.0,1.0,0.5,1.0
+q07,ocd,technical,obsessive compulsive disorder,BM25 + Synonyms,5,5,1.0,1.0,0.5,1.0
+q08,ocd,alternate,OCD,Keyword,5,5,1.0,1.0,0.5,1.0
+q08,ocd,alternate,OCD,TF-IDF,5,5,1.0,1.0,0.5,1.0
+q08,ocd,alternate,OCD,BM25,5,5,1.0,1.0,0.5,1.0
+q08,ocd,alternate,OCD,BM25 + Synonyms,5,5,1.0,1.0,0.5,1.0
+q09,diabetes,technical,type 2 diabetes mellitus,Keyword,17,20,0.4,0.11764705882352941,0.6,0.35294117647058826
+q09,diabetes,technical,type 2 diabetes mellitus,TF-IDF,17,242,1.0,0.29411764705882354,1.0,0.5882352941176471
+q09,diabetes,technical,type 2 diabetes mellitus,BM25,17,242,1.0,0.29411764705882354,1.0,0.5882352941176471
+q09,diabetes,technical,type 2 diabetes mellitus,BM25 + Synonyms,17,242,1.0,0.29411764705882354,1.0,0.5882352941176471
+q10,diabetes,alternate,type 2 diabetes medicines,Keyword,17,0,0.0,0.0,0.0,0.0
+q10,diabetes,alternate,type 2 diabetes medicines,TF-IDF,17,242,1.0,0.29411764705882354,1.0,0.5882352941176471
+q10,diabetes,alternate,type 2 diabetes medicines,BM25,17,242,1.0,0.29411764705882354,1.0,0.5882352941176471
+q10,diabetes,alternate,type 2 diabetes medicines,BM25 + Synonyms,17,242,1.0,0.29411764705882354,1.0,0.5882352941176471
+q11,gerd,technical,gastroesophageal reflux disease,Keyword,8,6,1.0,0.625,0.6,0.75
+q11,gerd,technical,gastroesophageal reflux disease,TF-IDF,8,131,0.8,0.5,0.4,0.5
+q11,gerd,technical,gastroesophageal reflux disease,BM25,8,131,0.8,0.5,0.6,0.75
+q11,gerd,technical,gastroesophageal reflux disease,BM25 + Synonyms,8,131,0.8,0.5,0.6,0.75
+q12,gerd,alternate,acid reflux,Keyword,8,1,0.2,0.125,0.1,0.125
+q12,gerd,alternate,acid reflux,TF-IDF,8,23,0.2,0.125,0.2,0.25
+q12,gerd,alternate,acid reflux,BM25,8,23,0.4,0.25,0.3,0.375
+q12,gerd,alternate,acid reflux,BM25 + Synonyms,8,23,0.4,0.25,0.3,0.375
+q13,epilepsy,technical,epilepsy,Keyword,16,7,0.8,0.25,0.6,0.375
+q13,epilepsy,technical,epilepsy,TF-IDF,16,7,1.0,0.3125,0.6,0.375
+q13,epilepsy,technical,epilepsy,BM25,16,7,1.0,0.3125,0.6,0.375
+q13,epilepsy,technical,epilepsy,BM25 + Synonyms,16,7,1.0,0.3125,0.6,0.375
+q14,epilepsy,alternate,seizure treatment,Keyword,16,4,0.8,0.25,0.4,0.25
+q14,epilepsy,alternate,seizure treatment,TF-IDF,16,390,0.8,0.25,0.4,0.25
+q14,epilepsy,alternate,seizure treatment,BM25,16,390,0.8,0.25,0.4,0.25
+q14,epilepsy,alternate,seizure treatment,BM25 + Synonyms,16,390,0.8,0.25,0.4,0.25
+q15,colitis,technical,ulcerative colitis,Keyword,8,8,1.0,0.625,0.8,1.0
+q15,colitis,technical,ulcerative colitis,TF-IDF,8,12,1.0,0.625,0.8,1.0
+q15,colitis,technical,ulcerative colitis,BM25,8,12,1.0,0.625,0.8,1.0
+q15,colitis,technical,ulcerative colitis,BM25 + Synonyms,8,12,1.0,0.625,0.8,1.0
+q16,colitis,alternate,ulcerative colitis treatment,Keyword,8,8,1.0,0.625,0.8,1.0
+q16,colitis,alternate,ulcerative colitis treatment,TF-IDF,8,390,1.0,0.625,0.8,1.0
+q16,colitis,alternate,ulcerative colitis treatment,BM25,8,390,1.0,0.625,0.8,1.0
+q16,colitis,alternate,ulcerative colitis treatment,BM25 + Synonyms,8,390,1.0,0.625,0.8,1.0
+q17,asthma,technical,asthma,Keyword,3,7,0.4,0.6666666666666666,0.3,1.0
+q17,asthma,technical,asthma,TF-IDF,3,7,0.6,1.0,0.3,1.0
+q17,asthma,technical,asthma,BM25,3,7,0.6,1.0,0.3,1.0
+q17,asthma,technical,asthma,BM25 + Synonyms,3,7,0.6,1.0,0.3,1.0
+q18,asthma,alternate,asthma maintenance,Keyword,3,4,0.2,0.3333333333333333,0.1,0.3333333333333333
+q18,asthma,alternate,asthma maintenance,TF-IDF,3,35,0.6,1.0,0.3,1.0
+q18,asthma,alternate,asthma maintenance,BM25,3,35,0.4,0.6666666666666666,0.3,1.0
+q18,asthma,alternate,asthma maintenance,BM25 + Synonyms,3,35,0.4,0.6666666666666666,0.3,1.0
+q19,panic,technical,panic disorder,Keyword,6,6,1.0,0.8333333333333334,0.6,1.0
+q19,panic,technical,panic disorder,TF-IDF,6,41,1.0,0.8333333333333334,0.5,0.8333333333333334
+q19,panic,technical,panic disorder,BM25,6,41,1.0,0.8333333333333334,0.6,1.0
+q19,panic,technical,panic disorder,BM25 + Synonyms,6,41,1.0,0.8333333333333334,0.6,1.0
+q20,panic,alternate,panic attacks,Keyword,6,1,0.2,0.16666666666666666,0.1,0.16666666666666666
+q20,panic,alternate,panic attacks,TF-IDF,6,17,0.6,0.5,0.5,0.8333333333333334
+q20,panic,alternate,panic attacks,BM25,6,17,1.0,0.8333333333333334,0.5,0.8333333333333334
+q20,panic,alternate,panic attacks,BM25 + Synonyms,6,17,1.0,0.8333333333333334,0.5,0.8333333333333334

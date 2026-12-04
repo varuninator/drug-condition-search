@@ -1,6 +1,4 @@
-pandas
-scikit-learn
-rank-bm25
-streamlit
-matplotlib
-
+scikit-learn>=1.5,<2
+rank-bm25==0.2.2
+streamlit>=1.40,<2
+matplotlib>=3.9,<4

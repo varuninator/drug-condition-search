@@ -1,0 +1,19 @@
+{
+  "corpus_sha256": "98c9b24177f249f6c78de65856e30edd95a7fa04cfbaf903ff2307f7450f17e4",
+  "precision_ceilings": {
+    "P@5": 0.9600000000000002,
+    "P@10": 0.8000000000000002
+  },
+  "input_hashes": {
+    "test_queries.csv": "e48ec2f2a74eabab10a84a3350326f036f319b3bc6809af3089a0aa6899bd939",
+    "relevance_judgments.csv": "9ec338df4a545d6e7b1c44efbbcd8045d1d5bd0535c0960d9cfe900d31c7dc71",
+    "synonyms.json": "053815308e8500a228b66efeef25822607da583c36b706c119ffa7e2930872cc"
+  },
+  "source_hashes": {
+    "keyword_search.py": "2a93bfa29012205402303be63e8301bd2957e5ec175c7fe6851bae85d9c8af4e",
+    "tfidf_search.py": "e6c0ba3f0fa5e5c7c4209ab30fe9b8f843489fc8c8e5fed28f8a124fb9e3870d",
+    "bm25_search.py": "4e2b90c406ce1c2608d20ff15ded050e17e744bf58d61fb23e5b92eddc955a86",
+    "expanded_search.py": "4bce96b3603aa39dd2aafcca869178cdfa69998c41c06f77e817cd5b45ae37b2",
+    "query_expansion.py": "6dfc4516c3f8b3248f6caf484622013e8fc77e8bed9b38d568872c7f487e3da6"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "accepted_additions": {
+    "hypertension": [
+      "captopril",
+      "prazosin",
+      "minoxidil",
+      "guanfacine",
+      "hydralazine",
+      "terazosin",
+      "nebivolol",
+      "nicardipine",
+      "nadolol",
+      "clonidine",
+      "metolazone",
+      "labetalol",
+      "telmisartan",
+      "esmolol"
+    ],
+    "migraine": [
+      "dihydroergotamine",
+      "zavegepant",
+      "valproic acid"
+    ],
+    "depression": [
+      "phenelzine",
+      "cariprazine",
+      "olanzapine",
+      "zuranolone",
+      "imipramine",
+      "doxepin",
+      "lumateperone",
+      "brexpiprazole",
+      "vilazodone"
+    ],
+    "ocd": [],
+    "diabetes": [
+      "insulin glargine",
+      "insulin aspart",
+      "dulaglutide",
+      "tirzepatide",
+      "saxagliptin anhydrous"
+    ],
+    "gerd": [
+      "nizatidine",
+      "dexlansoprazole"
+    ],
+    "epilepsy": [
+      "acetazolamide",
+      "clonazepam",
+      "brivaracetam",
+      "phenobarbital",
+      "rufinamide",
+      "vigabatrin",
+      "valproic acid"
+    ],
+    "colitis": [
+      "infliximab",
+      "prednisolone",
+      "ustekinumab",
+      "balsalazide",
+      "golimumab",
+      "adalimumab"
+    ],
+    "asthma": [],
+    "panic": [
+      "clonazepam",
+      "alprazolam"
+    ]
+  },
+  "scope_notes": {
+    "hypertension": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use.",
+    "migraine": "Acute treatment or prevention both count.",
+    "depression": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants.",
+    "ocd": "Explicit OCD treatment only.",
+    "diabetes": "Glycemic-control treatment; broad insulin diabetes-mellitus indications count. Exclude type-1-only disease modification, complication treatment and cardiovascular-risk reduction alone.",
+    "gerd": "Reflux disease or associated esophagitis. Gastroesophageal junction cancer is not reflux disease.",
+    "epilepsy": "Epileptic seizure treatment, including adjunct use. Exclude seizure-focus imaging, trial-exclusion statements and eclampsia seizures.",
+    "colitis": "Ulcerative-colitis treatment, including corticosteroid bridging and maintenance.",
+    "asthma": "Explicit long-term maintenance/prophylaxis. Exclude acute IV theophylline, COPD-only formulations and systemic steroids without an explicit maintenance indication in this selected label.",
+    "panic": "Panic disorder treatment, not general anxiety alone."
+  },
+  "method": "Explicit assistant judgment lists after reading source passages; not ranking-derived or reverse-extractor-derived."
+}

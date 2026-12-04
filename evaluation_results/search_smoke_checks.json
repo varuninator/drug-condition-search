@@ -1,15 +1,15 @@
 {
   "migraine": {
     "keyword": {
-      "matches": 9,
+      "matches": 12,
       "top_3": [
         "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
-        "ELETRIPTAN HYDROBROMIDE TABLET, FILM COATED [APNAR PHARMA LP]",
-        "FROVATRIPTAN (FROVATRIPTAN SUCCINATE) TABLET, FILM COATED [INGENUS PHARMACEUTICALS, LLC]"
+        "dihydroergotamine mesylate \u2014 INJECTION, SOLUTION; INTRAMUSCULAR, INTRAVENOUS, SUBCUTANEOUS",
+        "divalproex sodium \u2014 TABLET, DELAYED RELEASE; ORAL"
       ]
     },
     "tfidf": {
-      "matches": 9,
+      "matches": 12,
       "top_3": [
         "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
         "NARATRIPTAN TABLET [ASCLEMED USA INC.]",
@@ -17,7 +17,7 @@
       ]
     },
     "bm25": {
-      "matches": 9,
+      "matches": 12,
       "top_3": [
         "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
         "NARATRIPTAN TABLET [ASCLEMED USA INC.]",
@@ -25,7 +25,7 @@
       ]
     },
     "expanded_bm25": {
-      "matches": 9,
+      "matches": 12,
       "top_3": [
         "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
         "NARATRIPTAN TABLET [ASCLEMED USA INC.]",
@@ -35,41 +35,41 @@
   },
   "hypertension": {
     "keyword": {
-      "matches": 19,
+      "matches": 44,
       "top_3": [
+        "amiloride hydrochloride \u2014 TABLET; ORAL",
         "AMLODIPINE BESYLATE TABLET [REMEDYREPACK INC.]",
-        "ATENOLOL TABLET [QPHARMA INC]",
-        "BENAZEPRIL HYDROCHLORIDE TABLET, COATED [PD-RX PHARMACEUTICALS, INC.]"
+        "ATENOLOL TABLET [QPHARMA INC]"
       ]
     },
     "tfidf": {
-      "matches": 19,
+      "matches": 44,
       "top_3": [
+        "LABETALOL HYDROCHLORIDE \u2014 INJECTION, SOLUTION; INTRAVENOUS",
         "BISOPROLOL FUMARATE TABLET [ANI PHARMACEUTICALS, INC.]",
-        "DILTIAZEM HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [UPSHER-SMITH LABORATORIES, LLC]",
-        "LOSARTAN POTASSIUM TABLET, FILM COATED [REMEDYREPACK INC.]"
+        "Minoxidil \u2014 TABLET; ORAL"
       ]
     },
     "bm25": {
-      "matches": 19,
+      "matches": 44,
       "top_3": [
-        "LOSARTAN POTASSIUM TABLET, FILM COATED [REMEDYREPACK INC.]",
-        "BISOPROLOL FUMARATE TABLET [ANI PHARMACEUTICALS, INC.]",
-        "IRBESARTAN TABLET [BRYANT RANCH PREPACK]"
+        "Minoxidil \u2014 TABLET; ORAL",
+        "Dorzolamide Hydrochloride Ophthalmic Solution \u2014 SOLUTION/ DROPS; OPHTHALMIC",
+        "Brimonidine Tartrate \u2014 SOLUTION/ DROPS; OPHTHALMIC"
       ]
     },
     "expanded_bm25": {
-      "matches": 19,
+      "matches": 44,
       "top_3": [
         "BENAZEPRIL HYDROCHLORIDE TABLET, COATED [PD-RX PHARMACEUTICALS, INC.]",
-        "OLMESARTAN MEDOXOMIL TABLET, COATED OLMESARTAN MEDOXOMIL TABLET, COATED [INVENTIA HEALTHCARE LIMITED]",
-        "IRBESARTAN TABLET [BRYANT RANCH PREPACK]"
+        "Nebivolol hydrochloride \u2014 TABLET; ORAL",
+        "Nadolol \u2014 TABLET; ORAL"
       ]
     }
   },
   "type 2 diabetes": {
     "keyword": {
-      "matches": 18,
+      "matches": 23,
       "top_3": [
         "ACARBOSE TABLET [CHARTWELL RX, LLC]",
         "ATORVASTATIN CALCIUM TABLET, FILM COATED [REMEDYREPACK INC.]",
@@ -77,75 +77,75 @@
       ]
     },
     "tfidf": {
-      "matches": 55,
+      "matches": 242,
+      "top_3": [
+        "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+        "SAXAGLIPTIN (SAXAGLIPTIN HYDROCHLORIDE) \u2014 TABLET, FILM COATED; ORAL",
+        "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]"
+      ]
+    },
+    "bm25": {
+      "matches": 242,
       "top_3": [
         "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
         "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]",
         "REPAGLINIDE TABLET [BRYANT RANCH PREPACK]"
       ]
     },
-    "bm25": {
-      "matches": 55,
-      "top_3": [
-        "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
-        "DAPAGLIFLOZIN TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
-        "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]"
-      ]
-    },
     "expanded_bm25": {
-      "matches": 55,
+      "matches": 242,
       "top_3": [
         "INVOKANA (CANAGLIFLOZIN) TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
-        "DAPAGLIFLOZIN TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
-        "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]"
+        "GLIPIZIDE TABLET, EXTENDED RELEASE [REMEDYREPACK INC.]",
+        "REPAGLINIDE TABLET [BRYANT RANCH PREPACK]"
       ]
     }
   },
   "depression": {
     "keyword": {
-      "matches": 3,
+      "matches": 11,
       "top_3": [
         "AMITRIPTYLINE HYDROCHLORIDE TABLET, COATED [WESTMINSTER PHARMACEUTICALS, LLC]",
-        "LAMOTRIGINE TABLET, CHEWABLE [AUROBINDO PHARMA LIMITED]",
-        "NORTRIPTYLINE HYDROCHLORIDE CAPSULE [PD-RX PHARMACEUTICALS, INC.]"
+        "CAPLYTA (LUMATEPERONE) \u2014 CAPSULE; ORAL",
+        "Imipramine Hydrochloride \u2014 TABLET, FILM COATED; ORAL"
       ]
     },
     "tfidf": {
-      "matches": 3,
+      "matches": 11,
       "top_3": [
         "AMITRIPTYLINE HYDROCHLORIDE TABLET, COATED [WESTMINSTER PHARMACEUTICALS, LLC]",
-        "NORTRIPTYLINE HYDROCHLORIDE CAPSULE [PD-RX PHARMACEUTICALS, INC.]",
-        "LAMOTRIGINE TABLET, CHEWABLE [AUROBINDO PHARMA LIMITED]"
+        "Imipramine Hydrochloride \u2014 TABLET, FILM COATED; ORAL",
+        "ZURZUVAE (ZURANOLONE) \u2014 CAPSULE; ORAL"
       ]
     },
     "bm25": {
-      "matches": 3,
+      "matches": 11,
       "top_3": [
         "AMITRIPTYLINE HYDROCHLORIDE TABLET, COATED [WESTMINSTER PHARMACEUTICALS, LLC]",
-        "NORTRIPTYLINE HYDROCHLORIDE CAPSULE [PD-RX PHARMACEUTICALS, INC.]",
-        "LAMOTRIGINE TABLET, CHEWABLE [AUROBINDO PHARMA LIMITED]"
+        "lurasidone hydrochloride \u2014 TABLET, FILM COATED; ORAL",
+        "Imipramine Hydrochloride \u2014 TABLET, FILM COATED; ORAL"
       ]
     },
     "expanded_bm25": {
-      "matches": 14,
+      "matches": 25,
       "top_3": [
-        "MIRTAZAPINE TABLET, FILM COATED [AMERICAN HEALTH PACKAGING]",
-        "BUPROPION HYDROCHLORIDE TABLET, FILM COATED [PD-RX PHARMACEUTICALS, INC.]",
-        "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [QPHARMA, INC.]"
+        "CAPLYTA (LUMATEPERONE) \u2014 CAPSULE; ORAL",
+        "Vraylar (CARIPRAZINE) \u2014 CAPSULE, GELATIN COATED; ORAL",
+        "lurasidone hydrochloride \u2014 TABLET, FILM COATED; ORAL"
       ]
     }
   },
   "asthma": {
     "keyword": {
-      "matches": 3,
+      "matches": 7,
       "top_3": [
-        "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
-        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
-        "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]"
+        "AMINOPHYLLINE (AMINOPHYLLINE DIHYDRATE) \u2014 INJECTION, SOLUTION; INTRAVENOUS",
+        "Arformoterol tartrate \u2014 SOLUTION; RESPIRATORY (INHALATION)",
+        "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]"
       ]
     },
     "tfidf": {
-      "matches": 3,
+      "matches": 7,
       "top_3": [
         "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]",
         "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
@@ -153,19 +153,19 @@
       ]
     },
     "bm25": {
-      "matches": 3,
+      "matches": 7,
       "top_3": [
-        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
         "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
-        "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]"
+        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+        "Formoterol Fumarate \u2014 SOLUTION; RESPIRATORY (INHALATION)"
       ]
     },
     "expanded_bm25": {
-      "matches": 3,
+      "matches": 7,
       "top_3": [
-        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
         "FLUTICASONE PROPIONATE AEROSOL, METERED [TEVA PHARMACEUTICALS, INC.]",
-        "ZAFIRLUKAST TABLET, COATED [STRIDES PHARMA SCIENCE LIMITED]"
+        "MONTELUKAST SODIUM TABLET, FILM COATED [MAJOR PHARMACEUTICALS]",
+        "Formoterol Fumarate \u2014 SOLUTION; RESPIRATORY (INHALATION)"
       ]
     }
   },

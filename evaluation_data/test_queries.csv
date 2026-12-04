@@ -1,0 +1,21 @@
+query_id,topic,wording,query
+q01,hypertension,technical,hypertension
+q02,hypertension,alternate,high blood pressure
+q03,migraine,technical,migraine
+q04,migraine,alternate,migraine headache
+q05,depression,technical,major depressive disorder
+q06,depression,alternate,depression
+q07,ocd,technical,obsessive compulsive disorder
+q08,ocd,alternate,OCD
+q09,diabetes,technical,type 2 diabetes mellitus
+q10,diabetes,alternate,type 2 diabetes medicines
+q11,gerd,technical,gastroesophageal reflux disease
+q12,gerd,alternate,acid reflux
+q13,epilepsy,technical,epilepsy
+q14,epilepsy,alternate,seizure treatment
+q15,colitis,technical,ulcerative colitis
+q16,colitis,alternate,ulcerative colitis treatment
+q17,asthma,technical,asthma
+q18,asthma,alternate,asthma maintenance
+q19,panic,technical,panic disorder
+q20,panic,alternate,panic attacks

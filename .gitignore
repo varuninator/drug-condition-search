@@ -2,6 +2,6 @@
 __pycache__/
 *.py[cod]
 data/raw/
-data/backups/
-data_100/
+/backups/
+data/pilot_10/
 

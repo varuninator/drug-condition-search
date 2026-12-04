@@ -1,0 +1,222 @@
+{
+  "status": "assistant source-adjudicated development benchmark; independent human review pending",
+  "corpus_sha256": "98c9b24177f249f6c78de65856e30edd95a7fa04cfbaf903ff2307f7450f17e4",
+  "record_count": 500,
+  "topics": [
+    {
+      "topic": "hypertension",
+      "scope": "Systemic blood-pressure treatment; exclude ocular/pulmonary hypertension, explicit non-indications, obesity risk factors and amiloride potassium-restoration use.",
+      "pilot_relevant_drugs": [
+        "amlodipine",
+        "atenolol",
+        "benazepril",
+        "bisoprolol",
+        "candesartan",
+        "carvedilol",
+        "chlorthalidone",
+        "diltiazem",
+        "hydrochlorothiazide",
+        "irbesartan",
+        "lisinopril",
+        "losartan",
+        "nifedipine",
+        "olmesartan",
+        "propranolol",
+        "ramipril",
+        "spironolactone",
+        "torsemide",
+        "valsartan"
+      ],
+      "source_reviewed_additions": [
+        "captopril",
+        "prazosin",
+        "minoxidil",
+        "guanfacine",
+        "hydralazine",
+        "terazosin",
+        "nebivolol",
+        "nicardipine",
+        "nadolol",
+        "clonidine",
+        "metolazone",
+        "labetalol",
+        "telmisartan",
+        "esmolol"
+      ]
+    },
+    {
+      "topic": "migraine",
+      "scope": "Acute treatment or prevention both count.",
+      "pilot_relevant_drugs": [
+        "almotriptan",
+        "eletriptan",
+        "frovatriptan",
+        "naratriptan",
+        "propranolol",
+        "rizatriptan",
+        "sumatriptan",
+        "topiramate",
+        "zolmitriptan"
+      ],
+      "source_reviewed_additions": [
+        "dihydroergotamine",
+        "zavegepant",
+        "valproic acid"
+      ]
+    },
+    {
+      "topic": "depression",
+      "scope": "Unipolar depression, including postpartum depression, older symptom-relief indications and stated adjunct/combination treatment. Exclude bipolar-only indications, anxiety with depressive symptoms and CNS depressants.",
+      "pilot_relevant_drugs": [
+        "amitriptyline",
+        "bupropion",
+        "citalopram",
+        "desvenlafaxine",
+        "duloxetine",
+        "escitalopram",
+        "fluoxetine",
+        "mirtazapine",
+        "nortriptyline",
+        "paroxetine",
+        "sertraline",
+        "trazodone",
+        "venlafaxine"
+      ],
+      "source_reviewed_additions": [
+        "phenelzine",
+        "cariprazine",
+        "olanzapine",
+        "zuranolone",
+        "imipramine",
+        "doxepin",
+        "lumateperone",
+        "brexpiprazole",
+        "vilazodone"
+      ]
+    },
+    {
+      "topic": "ocd",
+      "scope": "Explicit OCD treatment only.",
+      "pilot_relevant_drugs": [
+        "clomipramine",
+        "fluoxetine",
+        "fluvoxamine",
+        "paroxetine",
+        "sertraline"
+      ],
+      "source_reviewed_additions": []
+    },
+    {
+      "topic": "diabetes",
+      "scope": "Glycemic-control treatment; broad insulin diabetes-mellitus indications count. Exclude type-1-only disease modification, complication treatment and cardiovascular-risk reduction alone.",
+      "pilot_relevant_drugs": [
+        "acarbose",
+        "canagliflozin",
+        "dapagliflozin",
+        "empagliflozin",
+        "glimepiride",
+        "glipizide",
+        "glyburide",
+        "linagliptin",
+        "metformin",
+        "pioglitazone",
+        "repaglinide",
+        "sitagliptin"
+      ],
+      "source_reviewed_additions": [
+        "insulin glargine",
+        "insulin aspart",
+        "dulaglutide",
+        "tirzepatide",
+        "saxagliptin anhydrous"
+      ]
+    },
+    {
+      "topic": "gerd",
+      "scope": "Reflux disease or associated esophagitis. Gastroesophageal junction cancer is not reflux disease.",
+      "pilot_relevant_drugs": [
+        "esomeprazole",
+        "famotidine",
+        "lansoprazole",
+        "omeprazole",
+        "pantoprazole",
+        "rabeprazole"
+      ],
+      "source_reviewed_additions": [
+        "nizatidine",
+        "dexlansoprazole"
+      ]
+    },
+    {
+      "topic": "epilepsy",
+      "scope": "Epileptic seizure treatment, including adjunct use. Exclude seizure-focus imaging, trial-exclusion statements and eclampsia seizures.",
+      "pilot_relevant_drugs": [
+        "carbamazepine",
+        "gabapentin",
+        "lacosamide",
+        "lamotrigine",
+        "levetiracetam",
+        "oxcarbazepine",
+        "pregabalin",
+        "topiramate",
+        "zonisamide"
+      ],
+      "source_reviewed_additions": [
+        "acetazolamide",
+        "clonazepam",
+        "brivaracetam",
+        "phenobarbital",
+        "rufinamide",
+        "vigabatrin",
+        "valproic acid"
+      ]
+    },
+    {
+      "topic": "colitis",
+      "scope": "Ulcerative-colitis treatment, including corticosteroid bridging and maintenance.",
+      "pilot_relevant_drugs": [
+        "mesalamine",
+        "sulfasalazine"
+      ],
+      "source_reviewed_additions": [
+        "infliximab",
+        "prednisolone",
+        "ustekinumab",
+        "balsalazide",
+        "golimumab",
+        "adalimumab"
+      ]
+    },
+    {
+      "topic": "asthma",
+      "scope": "Explicit long-term maintenance/prophylaxis. Exclude acute IV theophylline, COPD-only formulations and systemic steroids without an explicit maintenance indication in this selected label.",
+      "pilot_relevant_drugs": [
+        "fluticasone",
+        "montelukast",
+        "zafirlukast"
+      ],
+      "source_reviewed_additions": []
+    },
+    {
+      "topic": "panic",
+      "scope": "Panic disorder treatment, not general anxiety alone.",
+      "pilot_relevant_drugs": [
+        "fluoxetine",
+        "paroxetine",
+        "sertraline",
+        "venlafaxine"
+      ],
+      "source_reviewed_additions": [
+        "clonazepam",
+        "alprazolam"
+      ]
+    }
+  ],
+  "limitations": [
+    "20 queries represent ten topics; alternate wordings are correlated.",
+    "New-record phrase candidates were reviewed against source passages and explicit scope. Absence-screened negatives may still miss unrecognized terminology; no independent expert adjudication has occurred.",
+    "Queries overlap with development examples; this is not held-out testing.",
+    "Topic scopes include formulated judgment calls (e.g. adjunct depression treatment, broad insulin indications, and asthma maintenance); review the adjudication notes.",
+    "Scores describe retrieval against this provisional benchmark, not clinical correctness or a universal best method."
+  ]
+}

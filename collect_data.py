@@ -104,7 +104,7 @@ def collect(drug, raw_dir, max_candidates):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--drugs", nargs="+", default=DEFAULT_DRUGS, help="Generic names; quote multiword names")
-    parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parent / "data")
+    parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parent / "data" / "pilot_10")
     parser.add_argument("--max-candidates", type=int, default=10)
     parser.add_argument("--overwrite", action="store_true", help="Replace an existing populated CSV")
     args = parser.parse_args()
