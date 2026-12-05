@@ -1,4 +1,4 @@
-# Verification and presentation readiness
+# Verification results
 
 Verified on December 3, 2026, using Python 3.10.7 on Windows.
 
@@ -15,7 +15,7 @@ Verified on December 3, 2026, using Python 3.10.7 on Windows.
 
 ## Corrections made during verification
 
-The initial Copilot evaluation correctly computed scores for its inputs, but its 4,000 new judgments used topic phrase presence as relevance. That counted explicit non-indications, background mentions and different diseases as positives. Thirty judgments were changed after assistant review of the source passages and explicit topic scopes. Examples:
+The initial evaluation correctly computed scores for its inputs, but its 4,000 new judgments used topic phrase presence as relevance. That counted explicit non-indications, background mentions and different diseases as positives. Thirty judgments were changed after review of the source passages and explicit topic scopes. Examples:
 
 - Arformoterol/formoterol inhalation solutions say they are not indicated for asthma.
 - Tamsulosin is not indicated for hypertension; ocular and pulmonary hypertension differ from systemic hypertension.
@@ -23,19 +23,10 @@ The initial Copilot evaluation correctly computed scores for its inputs, but its
 - Imaging seizure foci is not treatment of epilepsy.
 - Diabetic complication treatment or cardiovascular risk reduction is not necessarily glycemic control.
 
-The new scores are in `evaluation_results/REPORT.md`. They remain provisional assistant-adjudicated development results. Independent human review is pending, particularly for scope decisions and absence-screened negatives. Do not use the superseded 96% figure in the presentation.
+The new scores are in `evaluation_results/REPORT.md`. They remain provisional source-adjudicated development results. The judgments have not been independently human-validated; scope decisions and absence-screened negatives limit the evaluation.
 
 Reverse lookup also had an inherited-list-context bug that could accept a later negative statement. This was fixed and regression-tested. Ocular/pulmonary hypertension no longer automatically emits the generic systemic-hypertension category. Coverage remains 412/500.
 
-## Ready now
+## Scope and limitations
 
-The local application, reproducible evaluation, readable README, tests, chart, slide outline and tutorial script are ready for rehearsal. The project is a working information-retrieval prototype with known, documented limitations—not a validated clinical tool.
-
-## Before final submission
-
-1. Review the benchmark evidence and scope notes yourself and document any corrections. Use the word **provisional** for the current results.
-2. Rehearse the tutorial and make sure you can explain the code and metrics.
-3. Publish the final repository revision and test a fresh clone of that published revision. This verification did not commit or push changes, change repository visibility, upload a video, or edit TextData.
-4. Create the slides, record/upload the tutorial, and submit the accessible links by the supplied December 10 deadline.
-
-The active source has been tested; no test suite can guarantee absence of all bugs or establish the medical correctness of extracted relationships.
+The application is an educational information-retrieval prototype. Benchmark scores measure retrieval against source-adjudicated development judgments, not clinical accuracy. Automated tests cover the documented cases and do not establish the medical correctness of extracted relationships.

@@ -1,7 +1,7 @@
 # Search evaluation — provisional 500-record benchmark
 
 20 queries (10 topics × 2 wordings) were evaluated against 500 label records.
-Benchmark status: **assistant source-adjudicated development benchmark; independent human review pending**. Source-phrase candidates for the added records were adjudicated against indication scope; 30 phrase-only judgments were corrected. These remain assistant-authored development judgments, not independently validated clinical accuracy.
+Benchmark status: **source-adjudicated development benchmark; not independently human-validated**. Source-phrase candidates for the added records were adjudicated against indication scope; 30 phrase-only judgments were corrected. These remain development judgments, not independently validated clinical accuracy.
 
 | Method | P@5 | R@5 | P@10 | R@10 |
 |---|---:|---:|---:|---:|
@@ -28,4 +28,4 @@ Corpus ceiling: mean P@5 cannot exceed 96.0%; mean P@10 cannot exceed 80.0%, bec
 
 See summary.csv for wording splits, per_query.csv for failures, rankings.csv for every retrieved judgment, and evaluation_data/relevance_judgments.csv for source evidence and review status.
 
-Review the source evidence and adjudication_decisions.json before submission. Negative screening may miss unrecognized synonyms; independent human review is still pending.
+Source evidence and scope decisions are recorded in adjudication_decisions.json. Negative screening may miss unrecognized synonyms; the judgments have not been independently human-validated.

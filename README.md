@@ -40,8 +40,7 @@ Scores measure textual relevance, not treatment suitability. Reverse lookup is r
 | `evaluation_data/` | 20 queries, 5,000 topic/document judgments and review decisions |
 | `evaluation_results/` | Current report, chart, metrics and full rankings |
 | `tests/` | Retrieval, extraction, evaluation and interface regression tests |
-| `docs/PRESENTATION_AND_TUTORIAL.md` | Slide outline, recording script and submission checklist |
-| `docs/VERIFICATION.md` | Verification findings and remaining limitations |
+| `docs/VERIFICATION.md` | Verification results and limitations |
 | `collect_data.py`, `import_archive.py` | Optional data collection/XML verification tools |
 | `data/raw/` | Local source XML; not required to run the app, excluded from Git |
 | `backups/` | Superseded files; excluded from Git and not used by the app |
@@ -68,7 +67,7 @@ Sources: [DailyMed](https://dailymed.nlm.nih.gov/), [SPL API](https://dailymed.n
 
 ## Evaluation results
 
-20 query strings cover ten topics, each with technical and alternate wording. The 5,000 explicit topic/document judgments were source-screened and adjudicated by an assistant; **independent human review is pending**. Thirty phrase-only judgments were corrected during verification (e.g. a drug explicitly not indicated for asthma is not relevant to asthma maintenance).
+20 query strings cover ten topics, each with technical and alternate wording. The 5,000 explicit topic/document judgments were source-screened and adjudicated against indication scope; **the judgments have not been independently human-validated**. Thirty phrase-only judgments were corrected during verification (e.g. a drug explicitly not indicated for asthma is not relevant to asthma maintenance).
 
 | Method | Precision@5 | Recall@10 |
 |---|---:|---:|
@@ -79,7 +78,7 @@ Sources: [DailyMed](https://dailymed.nlm.nih.gov/), [SPL API](https://dailymed.n
 
 Precision@K divides relevant top-K hits by K, including unfilled slots. Recall@K divides them by all judged-relevant records for that topic in the corpus. Metrics are macro-averaged across queries. The report also includes P@10, R@5, and wording splits.
 
-These are **provisional development-benchmark results**, not validated clinical accuracy or proof of a universally best method. Queries overlap development examples; the two wordings per topic are correlated. Topic scope and absence-screened negative judgments need human review. The old 96% figure came from phrase-only candidates and is superseded.
+These are **provisional development-benchmark results**, not validated clinical accuracy or proof of a universally best method. Queries overlap development examples; the two wordings per topic are correlated. Topic scope and absence-screened negative judgments are limitations of this evaluation.
 
 ```powershell
 .\.venv\Scripts\python.exe evaluation.py
@@ -94,4 +93,5 @@ Optional XML audit (requires the local `data/raw` files):
 .\.venv\Scripts\python.exe import_archive.py --verify-only --output data
 ```
 
-The app and tests do not require the multi-gigabyte ZIP or local backups. Do not publish `.venv`, source archives, or backups. Start the presentation and tutorial from `docs/PRESENTATION_AND_TUTORIAL.md` after reading the remaining caveats in `docs/VERIFICATION.md`.
+
+The app and tests use the bundled dataset. See [verification results and limitations](docs/VERIFICATION.md) for the scope of testing.

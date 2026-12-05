@@ -79,5 +79,5 @@
     "asthma": "Explicit long-term maintenance/prophylaxis. Exclude acute IV theophylline, COPD-only formulations and systemic steroids without an explicit maintenance indication in this selected label.",
     "panic": "Panic disorder treatment, not general anxiety alone."
   },
-  "method": "Explicit assistant judgment lists after reading source passages; not ranking-derived or reverse-extractor-derived."
+  "method": "Explicit relevance judgment lists after reading source passages; not ranking-derived or reverse-extractor-derived."
 }

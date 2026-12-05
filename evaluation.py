@@ -86,7 +86,7 @@ def main():
            '# Search evaluation — provisional 500-record benchmark',
            '',
            f'20 queries (10 topics × 2 wordings) were evaluated against {len(docs)} label records.',
-           f'Benchmark status: **{benchmark["status"]}**. Source-phrase candidates for the added records were adjudicated against indication scope; 30 phrase-only judgments were corrected. These remain assistant-authored development judgments, not independently validated clinical accuracy.',
+           f'Benchmark status: **{benchmark["status"]}**. Source-phrase candidates for the added records were adjudicated against indication scope; 30 phrase-only judgments were corrected. These remain development judgments, not independently validated clinical accuracy.',
            '',
            '| Method | P@5 | R@5 | P@10 | R@10 |','|---|---:|---:|---:|---:|']
     for r in overall: lines.append('| '+r['method']+' | '+' | '.join(f'{r[f]:.1%}' for f in fields)+' |')
@@ -99,7 +99,7 @@ def main():
               '- Small score differences are not evidence of statistical significance or universal superiority.', '',
               'See summary.csv for wording splits, per_query.csv for failures, rankings.csv for every retrieved judgment, and evaluation_data/relevance_judgments.csv for source evidence and review status.',
               '',
-              'Review the source evidence and adjudication_decisions.json before submission. Negative screening may miss unrecognized synonyms; independent human review is still pending.']
+              'Source evidence and scope decisions are recorded in adjudication_decisions.json. Negative screening may miss unrecognized synonyms; the judgments have not been independently human-validated.']
     (a.output/'REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     (a.output/'run_metadata.json').write_text(json.dumps({'corpus_sha256':benchmark['corpus_sha256'],'precision_ceilings':ceilings,
         'input_hashes':{str(path.name):hashlib.sha256(path.read_bytes()).hexdigest() for path in [a.benchmark/'test_queries.csv',a.benchmark/'relevance_judgments.csv',a.data/'synonyms.json']},

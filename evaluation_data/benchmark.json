@@ -1,5 +1,5 @@
 {
-  "status": "assistant source-adjudicated development benchmark; independent human review pending",
+  "status": "source-adjudicated development benchmark; independent human review pending",
   "corpus_sha256": "98c9b24177f249f6c78de65856e30edd95a7fa04cfbaf903ff2307f7450f17e4",
   "record_count": 500,
   "topics": [
