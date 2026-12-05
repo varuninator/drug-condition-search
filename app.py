@@ -1,4 +1,3 @@
-"""Streamlit interface for the CS410 Drug-Condition Search project."""
 import json
 from pathlib import Path
 
@@ -39,7 +38,7 @@ except (OSError, ValueError, KeyError) as error:
     st.error(f"Could not load the dataset: {error}")
     st.stop()
 
-st.caption("CS410 · INFORMATION RETRIEVAL")
+st.caption("INFORMATION RETRIEVAL")
 st.title("Drug-Condition Search")
 st.write("Explore drug indications with ranked search and evidence from DailyMed labels.")
 st.caption(f"{len(documents)} drug labels · 4 search methods · Original source passages")

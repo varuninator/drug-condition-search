@@ -1,6 +1,6 @@
 # Drug-Condition Search
 
-A CS410 information-retrieval project that searches 500 DailyMed prescription labels. Enter a condition to retrieve drugs, or enter a drug to inspect condition candidates and original indication text. This is an educational text-search tool, not a prescribing tool.
+An information-retrieval project that searches 500 DailyMed prescription labels. Enter a condition to retrieve drugs, or enter a drug to inspect condition candidates and original indication text. This is an educational text-search tool, not a prescribing tool.
 
 ## Start here
 
